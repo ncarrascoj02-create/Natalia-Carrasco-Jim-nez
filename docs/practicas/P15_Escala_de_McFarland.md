@@ -182,7 +182,7 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 | Código del lote docente | [Escribe aquí] |
 | Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | [Escribe aquí] |
 | Cloruro de bario dihidratado: identidad y lote | [Escribe aquí] |
-| Fecha de preparación | [dd/mm/aaaa] |
+| Fecha de preparación | 2/12/2026 |
 | Profesorado responsable de autorizar la preparación | [Escribe aquí] |
 | Material biológico utilizado | No se utiliza en esta práctica. |
 
