@@ -214,7 +214,8 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 1 — Preparación del colorante
 
 - **Archivo previsto:** `../assets/P03/01_preparacion_colorante.jpg`
-- **Texto alternativo:** Preparación autorizada de la solución de azul de metileno.
+- **Texto alternativo:** Preparación autorizada de la solución de azul de metileno.![Preparación del colorante](../assets/P03/preparacion_autorizada_de_la_solucion_de_azul_de_metileno_01.jpg)
+
 - **Pie de foto:** [Describe la pesada y preparación de la solución; registra la concentración final indicada en la etiqueta.]
 - **Control de seguridad o calidad visible:** [Completa]
 - **Autoría:** [Propia / compartida con tu pareja]
