@@ -7,7 +7,7 @@ assessment_criteria: CE02.a–CE02.g
 transversal_learning_outcome: RA01
 page_type: practical-notebook
 student_completion: individual
-reference_document: "práctica2_Tinciónvital.pdf"
+reference_document: "práctica2_Tinciónvital.pdf"
 ---
 
 # P03 — Tinción vital con azul de metileno
@@ -29,25 +29,25 @@ reference_document: "práctica2_Tinciónvital.pdf"
 
 ## 2. Resumen
 
-En esta práctica aplicarás o interpretarás una tinción vital con azul de metileno para aumentar el contraste de una preparación y observar mejor algunas estructuras celulares. Prepararás el material, identificarás la muestra y el reactivo, aplicarás la secuencia de tinción indicada y compararás el resultado con una observación en fresco. Registrarás concentraciones, tiempos, aumentos, controles y posibles cambios producidos por el colorante. También valorarás si la preparación permite interpretar la morfología o si existen artefactos. El resultado esperado es una comparación razonada entre ambas preparaciones, con imágenes autorizadas, descripción técnica y una conclusión que no confunda la mejora del contraste con una identificación definitiva.
+En esta práctica aplicarás o interpretarás una tinción directa con azul de metileno y la compararás con la observación en fresco de P02. La tinción vital corresponde a la muestra fresca sin centrifugar. Si se autoriza la centrifugación, prepararás una muestra concentrada y teñida después; esta variante no permite inferir movilidad ni viabilidad. Registrarás el reactivo, los aumentos, los controles, los hallazgos y las limitaciones, con imágenes autorizadas e identificaciones solo orientativas.
 
 ## 3. Finalidad y resultados esperados
 
-La tinción vital con azul de metileno se utiliza para incrementar el contraste de una preparación y facilitar la observación microscópica. Esta práctica permite seleccionar el material y el colorante apropiados, preparar una muestra teñida, realizar una observación de calidad y compararla con la preparación en fresco de P02.
+La tinción directa con azul de metileno aumenta el contraste de una muestra fresca sin centrifugar y se compara con su preparación en fresco de P02. La modalidad centrifugada es una adaptación docente distinta: concentra la muestra antes de teñirla y no debe interpretarse como una prueba de viabilidad.
 
 Al finalizar deberás poder:
 
 - manipular un colorante de forma segura conforme a su FDS;
-- preparar una tinción vital válida, sin comprometer la calidad de la muestra;
+- preparar o analizar una tinción vital directa válida, sin comprometer la calidad de la muestra;
 - observar y describir las estructuras visibles tras la tinción;
 - comparar el contraste, la morfología observable y las limitaciones de una preparación teñida frente a una preparación en fresco; y
 - comunicar el resultado mediante registro técnico, imágenes y una interpretación razonada.
 
 ## 4. Recursos, seguridad y autorización
 
-**Recursos previstos:** microscopio óptico, portaobjetos y cubreobjetos limpios, pipeta Pasteur o gotero, papel absorbente, muestra o preparación docente autorizada y solución de azul de metileno apta para uso docente.
+**Recursos previstos:** microscopio óptico, portaobjetos y cubreobjetos limpios, pipeta Pasteur o gotero, papel absorbente, muestra o preparación docente autorizada y solución de azul de metileno apta para uso docente. Si el centro autoriza prepararla, se requieren azul de metileno en polvo, balanza, espátula, material de pesada, agua destilada y matraz aforado de 100 mL.
 
-**Responsabilidad del centro:** proporcionar un reactivo vigente, correctamente etiquetado y con la ficha de datos de seguridad (FDS) accesible. La preparación de disoluciones, las concentraciones, el posible uso de vaselina, la opción de concentrar una muestra y los aumentos del microscopio deben ajustarse al protocolo validado por el centro; no se deducen automáticamente de la guía histórica de referencia.
+**Responsabilidad del centro:** proporcionar un reactivo vigente, correctamente etiquetado y con la ficha de datos de seguridad (FDS) accesible. El centro debe autorizar la preparación de la solución al 0,5 % p/v y confirmar el método, el EPI, el almacenamiento y la gestión de residuos. La centrifugación, el posible uso de vaselina y los aumentos también requieren protocolo local validado.
 
 **Riesgos:** exposición al colorante, salpicaduras, manchas, contacto con muestra autorizada, rotura o corte con vidrio y gestión incorrecta de residuos químicos.
 
@@ -57,11 +57,11 @@ Al finalizar deberás poder:
 
 ## 5. Fundamento técnico
 
-Las tinciones vitales emplean colorantes de baja toxicidad y a baja concentración para aumentar el contraste de la preparación y mejorar la visualización. El azul de metileno puede resaltar determinadas estructuras, pero la tinción puede modificar la percepción de la muestra y no debe interpretarse como una identificación definitiva.
+La tinción vital directa con azul de metileno puede aumentar el contraste de una muestra fresca y resaltar algunas estructuras, pero el colorante también puede modificar su aspecto. La FDS del reactivo determina las medidas de manipulación; la tinción no permite por sí sola una identificación definitiva.
 
 La comparación con la preparación en fresco es esencial: la tinción puede facilitar el reconocimiento de contornos y detalles, mientras que la preparación sin teñir puede aportar otra información sobre el comportamiento de la muestra. Cualquier movimiento observado debe analizarse con cautela, diferenciándolo de corrientes, vibraciones o artefactos.
 
-El documento adjunto propone una preparación directa y otra tras concentración, así como una formulación histórica de la disolución. Se utiliza solo como referencia técnica. La concentración, el método de preparación, la centrifugación y el sellado efectivos serán los que establezca el centro conforme a la FDS y los protocolos actuales.
+La ficha contempla dos rutas: tinción vital directa de la muestra fresca sin centrifugar y preparación concentrada por centrifugación seguida, si se autoriza localmente, de una tinción. La solución propuesta es azul de metileno al 0,5 % p/v y solo se prepara con autorización docente y FDS disponible. El PNT citado orienta sobre muestras frescas, pero no establece esa concentración ni valida la centrifugación de agua estancada.
 
 ## 6. Procedimiento y controles de calidad
 
@@ -78,15 +78,54 @@ El documento adjunto propone una preparación directa y otra tras concentración
 
 ### Procedimiento específico
 
-**[PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) de referencia:** [SEIMC, procedimiento 1a: procesamiento general de muestras](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf)
+**PNT de referencia:** [SEIMC, PNT-GE-03: diagnóstico microbiológico de las infecciones gastrointestinales parasitarias (2008; descargar PDF)](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia30.pdf)
 
-1. Verifica muestra, azul de metileno, ficha de seguridad, portaobjetos, cubreobjetos y microscopio; usa EPI y etiqueta.
-2. Deposita la cantidad indicada de muestra con pipeta o asa, evitando salpicaduras y contaminación cruzada.
-3. Añade azul de metileno con gotero o pipeta; mezcla suavemente y respeta concentración y tiempo autorizados.
-4. Coloca el cubreobjetos inclinado y elimina exceso sin presionar; sella solo si el procedimiento lo autoriza.
-5. Observa de menor a mayor aumento; registra contraste, forma, distribución celular y aumento utilizado.
-6. Compara con una preparación en fresco o control; identifica sobreteñido, precipitado y burbujas como limitaciones.
-7. Gestiona colorante, vidrio y material contaminado en recipientes designados; limpia y registra la evidencia.
+El PNT-GE-03 describe el examen parasitológico de muestras fecales; aquí se toma únicamente como referencia técnica para la preparación fresca con azul de metileno. No valida el análisis de agua estancada, la concentración del colorante ni la centrifugación de esta ficha. Indica usar la tinción en muestras frescas sin conservantes y advierte que la concentración puede destruir trofozoítos. La viabilidad y los parámetros locales deben confirmarse antes de ejecutar cada modalidad.
+
+#### Procedimiento previo. Preparación de la solución de azul de metileno al 0,5 % p/v
+
+**Referencias técnicas para la pesada y preparación de disoluciones:** [Universitat de València, *Operaciones básicas del laboratorio analítico*, apartados 4.1 y 4.3](https://www.uv.es/gammmm/Subsitio%20Operaciones/4%20Operaciones%20Basicas.htm), y [*Cuaderno de laboratorio de Química (Grado en Biología)*, procedimiento general para preparar una disolución](https://www.uv.es/organica/CUADERNOS%20LABORATORIOS/cuadernillos%20CASTELLANO/GBIOLOGIA_QUIMICA_CuadernoLaboratorio1516.pdf), para pesar, disolver, transferir cuantitativamente, enrasar y homogeneizar. Para criterios sobre pesada y balanzas: [EDQM, Consejo de Europa, *Weighing according to the European Pharmacopoeia* (2022)](https://www.edqm.eu/en/-/pesage-dans-la-pharmacop%C3%A9e-europ%C3%A9enne). Estas referencias respaldan las operaciones generales; no fijan la concentración de azul de metileno ni sustituyen la FDS o la autorización del centro.
+
+1. Confirma la autorización docente, la FDS y el protocolo del centro; si falta alguno, no prepares el colorante y solicita la solución de trabajo aprobada.
+2. Ponte el EPI indicado, protege la superficie y reúne balanza, espátula, material de pesada, vaso, varilla, agua destilada y matraz aforado de 100 mL.
+3. Comprueba que el reactivo esté identificado y vigente; etiqueta el matraz con el nombre del colorante y la concentración objetivo antes de comenzar.
+4. Tara el material de pesada y mide 0,50 g de azul de metileno en polvo; evita generar polvo y sigue las medidas de la FDS.
+5. Añade al vaso una porción de agua destilada, incorpora el colorante y mezcla con la varilla hasta disolverlo.
+6. Transfiere la solución al matraz aforado; enjuaga el vaso y la varilla con pequeñas porciones de agua destilada y añade los enjuagues.
+7. Completa con agua destilada hasta la marca de 100 mL, tapa el matraz y homogeneiza invirtiéndolo varias veces.
+8. Completa la etiqueta con concentración 0,5 % p/v, fecha, responsable y condiciones de conservación o caducidad indicadas por el centro; limpia y gestiona residuos según FDS.
+
+#### A. Tinción vital directa sin centrifugación
+
+1. Confirma la autorización y procedencia docente de la muestra; para la tinción vital directa, comprueba que esté fresca y sin conservantes.
+2. Revisa la FDS y el etiquetado del azul de metileno; ponte el EPI indicado y prepara material limpio e íntegro.
+3. Identifica el portaobjetos con el código de muestra, sin datos personales, y protege la superficie de trabajo según el protocolo del centro.
+4. Homogeneiza suavemente la muestra cerrada solo si lo indica el centro; evita aerosoles, salpicaduras y contaminación cruzada.
+5. Deposita en el portaobjetos una gota de muestra con pipeta Pasteur limpia; no reutilices la pipeta entre muestras.
+6. Añade la cantidad de solución de azul de metileno especificada por el protocolo validado; no prepares ni diluyas reactivo sin autorización.
+7. Mezcla suavemente con material limpio, si así lo establece el método; evita extender la gota fuera del área de observación.
+8. Coloca el cubreobjetos desde un borde y bájalo lentamente para reducir burbujas; no presiones ni selles salvo autorización expresa.
+9. Observa pronto con el microscopio y la secuencia de aumentos indicada por el centro; evita que la preparación se seque.
+10. Registra aumento, contraste, morfología y artefactos; interpreta la tinción solo dentro de sus límites y compárala con P02.
+11. Retira la preparación y elimina muestra, colorante, vidrio y material usado por las rutas designadas; limpia el puesto e informa incidencias.
+
+#### B. Preparación concentrada con centrifugación y tinción posterior
+
+Esta ruta es una adaptación docente, no una tinción vital validada por el PNT. La concentración puede destruir trofozoítos; no interpretes movimiento ni viabilidad en esta preparación.
+
+1. Confirma que la muestra y la centrifugación estén autorizadas; usa solo material docente seguro y no continúes sin parámetros locales validados.
+2. Verifica FDS, EPI, tubos compatibles e íntegros, rotor aprobado y protocolo que especifique volumen, fuerza relativa, tiempo y fracción que se recuperará.
+3. Identifica el tubo y prepara la alícuota con el volumen establecido en el protocolo docente validado; registra ese volumen antes de centrifugar.
+4. Equilibra los tubos con la misma carga y disposición indicada por el fabricante; cierra tapas y comprueba el rotor antes de iniciar.
+5. Centrifuga con la fuerza relativa y el tiempo aprobados para ese rotor; no conviertas ni extrapoles rpm entre equipos.
+6. Espera la detención completa del rotor antes de abrir; ante rotura, fuga o vibración anómala, no manipules el contenido y avisa al docente.
+7. Retira el tubo verticalmente y recupera solo la fracción —sedimento o sobrenadante— indicada por el protocolo validado.
+8. Deposita una gota de esa fracción en un portaobjetos limpio e identificado; usa pipeta limpia y evita resuspender material no indicado.
+9. Añade azul de metileno solo si el protocolo docente autoriza esta adaptación y especifica reactivo y cantidad; no la presentes como método validado por SEIMC.
+10. Mezcla suavemente si está indicado y coloca el cubreobjetos desde un borde; evita burbujas, presión y sellado no autorizado.
+11. Observa con el microscopio y los aumentos indicados; registra que hubo centrifugación y la fracción examinada.
+12. No infieras movilidad ni viabilidad a partir de esta preparación: la concentración puede destruir trofozoítos y alterar la muestra.
+13. Gestiona tubo, preparación, colorante y material usado según las rutas del centro; limpia el equipo según instrucciones e informa incidencias.
 
 ### Controles de calidad
 
@@ -103,14 +142,14 @@ El documento adjunto propone una preparación directa y otra tras concentración
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** Natalia Carrasco Jiménez
-- **Fecha real de realización:** 01/10/2026
-- **Grupo:** 2ºLaboratorio Clínico y Biomédico
-- **Pareja de trabajo, si procede:** Trabajo individual
-- **Rol o tarea principal que realizaste:** Teñir con azul de metileno la gota de agua estancada que deposito en el portaobjetos y visualizarla al microscopio.
-- **Modalidad realmente realizada:** Preparación docente teñida 
-- **Código o descripción de la muestra/material docente: Muestra de agua estancada procedente de una charca,utilizada como material docente para la práctica de tinción con azul de metileno y posterior observación microscópica.
-- **Reactivo utilizado:** Nombre:azul de metileno;concentración:no especificada;lote o referencia:no indicado.
+- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
+- **Fecha real de realización:** [dd/mm/aaaa]
+- **Grupo:** [Indica tu grupo]
+- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
+- **Rol o tarea principal que realizaste:** [Describe tu participación]
+- **Modalidad realmente realizada:** [Muestra autorizada / preparación docente teñida / imagen o vídeo / otra; descríbela]
+- **Código o descripción de la muestra/material docente:** [Completa sin incluir datos personales o clínicos]
+- **Reactivo utilizado:** [Nombre, concentración indicada por el centro, lote o referencia si procede]
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -118,144 +157,172 @@ El documento adjunto propone una preparación directa y otra tras concentración
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | Muestra de agua estancada de una charca utilizada con fines docentes.No es una muestra clínica. |
-| FDS y estado del reactivo | Se utilizó azul de metileno.Se comprobó su estado y aspecto antes de utilizarlo.No se dispone información sobre lote ni la concentración. |
-| EPI y medidas de seguridad aplicadas | Uso de bata y guantes.Se evitó el contacto directo con el colorante y se mantuvo limpia la zona de trabajo. |
-| Estado del portaobjetos y cubreobjetos | Portaobjetos y cubreobjetos limpios,secos y sin roturas visibles antes de realizar la preparación. |
-| Aumento(s) utilizado(s) | Objetivos de 10x y 40x |
+| Autorización o modalidad segura de la muestra | [Completa] |
+| FDS y estado del reactivo | [Completa] |
+| EPI y medidas de seguridad aplicadas | [Completa] |
+| Estado del portaobjetos y cubreobjetos | [Completa] |
+| Aumento(s) utilizado(s) | [Completa] |
 
 ### 8.2 Hipótesis de comparación
 
 Antes de observar, indica qué diferencia esperas encontrar entre la preparación en fresco de P02 y la preparación teñida con azul de metileno. Si trabajaste con una imagen o preparación docente, formula la hipótesis a partir de la información disponible.
 
-Se espera que en la preparación en fresco se observen los microorganismos en su estado natural,pudiendo apreciar mejor su movimiento,mientras que en la preparación teñida con azul de metileno se espera observar un mayor contraste y distinguir mejor algunas estructuras celulares. 
+[Escribe aquí tu hipótesis.]
 
-## 10. Controles y resultados de la tinción [ALUMNADO · RELLENABLE · DURANTE]
+## 9. Controles y resultados de la tinción [ALUMNADO · RELLENABLE · DURANTE]
 
-### 10.1 Comprobación de calidad
+### 9.1 Comprobación de calidad
 
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
-| Reactivo correctamente identificado y apto para uso | Se comprobó que el reactivo era azul de metileno y que estaba en condiciones de uso|Sí| El color estaba correctamente identificado y permitió realizar la tinción |
-| Preparación sin burbujas o artefactos limitantes | Se observo la preparación,comprobando que no hubiera burbujas que dificulten la visión(si que había alguna pero pequeña) | Sí | Las burbujas pueden dificultar la observación de la muestra |
-| Contraste suficiente para la observación | La muestra presentó una coloración azul que facilitó distinguir algunas estructuras | Sí | El azul de metileno aumenta el contraste y facilita la observación microscópica |
-| Enfoque e iluminación adecuados | Se ajusto el enfoque y la iluminación del microscopio hasta conseguir una imagen clara | Sí | Permite observar mejor las estructuras presentes en la muestra |
-| Gestión correcta de residuos y limpieza | Se limpiaron los materiales y se eliminaron los residuos siguiendo las normas del laboratorio | Sí | Evita contaminaciones y mantiene el puesto de trabajo limpio y seguro |
+| Reactivo correctamente identificado y apto para uso | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Preparación sin burbujas o artefactos limitantes | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Contraste suficiente para la observación | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Enfoque e iluminación adecuados | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Gestión correcta de residuos y limpieza | [Completa] | [Sí / No / Parcialmente] | [Completa] |
 
-### 10.2 Registro de hallazgos
+### 9.2 Registro de hallazgos
 
 | Campo o elemento observado | Aspecto tras la tinción | ¿Qué detalle permite apreciar? | Limitación o duda |
 |---|---|---|---|
-| Observación 1 | Portaobjetos con una gota de muestra teñida intensamente de azul de metileno y cubierta con un cubreobjetos | Permite comprobar el montaje correcto en fresco, el volumen del colorante utilizado y la ausencia de burbujas grandes de la extensión | No permite analizar estructuras celulares ni microorganismos al tratarse de una observación a simple vista, sin microscopio |
-| Observación 2 | Fondo violeta/azulado, con restos orgánicos, destacando resto vegetal con zonas amarillentas y azuladas | Permite diferenciar la morfología externa, contornos de la estructura central y el contraste del fondo respecto a los detritos | Al ser un tinte básico general, no tiene especificidad estricta para definir la especie exacta o determinar si se ha teñido por completo |
-| Observación 3 | Campo superior:muestra en fresco transparente/amarillenta sin contraste | Permite contrastar directamente el aumento estructural del elemento biológico tras aplicar el colorante respecto a la muestra sin teñir | La tinción en masa del fondo dificulta la visualización clarade estructuras bacterianas muy pequeñas por acumulación de precipitado |
+| [Observación 1] | [Completa] | [Completa] | [Completa] |
+| [Observación 2] | [Completa] | [Completa] | [Completa] |
+| [Observación 3] | [Completa] | [Completa] | [Completa] |
 
-## 11. Comparación con la observación en fresco [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
+## 10. Comparación con la observación en fresco [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
-| Aspecto comparado | P02 — Observación de agua estancada mediante preparación en fresco | P03 — Tinción vital con azul de metileno | Interpretación de la diferencia |
+| Aspecto comparado | P02 — Observación de agua estancada mediante preparación en fresco | P03 — Tinción vital directa / preparación concentrada teñida | Interpretación de la diferencia |
 |---|---|---|---|
-| Contraste | Bajo,se observaron los microorganismos con poco contraste | Mayor contraste gracias a la coloración azul | El colorante facilita distinguir las estructuras de la muestra |
-| Morfología o detalles visibles | Se apreciaba la forma general de algunos microorganismos | Se podían distinguir mejor algunas formas y detalles celulares | La tinción mejora la visualización de las estrucuras |
-| Movimiento observado | Se podrán observar movimientos de algún microorganismo | Los movimientos eran difíciles de observar o no se apreciaban | La tinción puede alterar o impedir el movimiento natural de los microorganismos |
-| Facilidad de observación | Era más difícil gobernarte algunas estructuras por la falta de contraste | Resultaba más fácil identificar formas por la coloración | El azul de metileno facilita la observación microscópica |
-| Limitaciones | El bajo contraste dificultaba observar algunos detalles | La tinción podía alterar las estructuras y dificultar la observación de movimientos | Cada técnica tiene sus ventajas y limitaciones |
+| Contraste | [Completa] | [Completa] | [Completa] |
+| Morfología o detalles visibles | [Completa] | [Completa] | [Completa] |
+| Movimiento observado (solo modalidad sin centrifugación) | [Completa] | [Completa] | [Completa] |
+| Facilidad de observación | [Completa] | [Completa] | [Completa] |
+| Limitaciones | [Completa] | [Completa] | [Completa] |
 
 ### Resultado principal
 
 Resume qué aportó la tinción a la observación y qué información debe interpretarse con cautela. Indica expresamente si el resultado procede de una ejecución propia, una preparación docente o material audiovisual.
 
-La tinción con azul de metileno permitió mejorar el contraste y facilitar la observación de las estructuras presentes en la muestra de agua estancada.Se distinguió en elaboración de forma ovalada y aparentes partículas y restos.Sin embargo,la coloración puede alterar el aspecto natural de los organismos, por lo que no se puede identificar con seguridad su especie (fuente creemos que puede ser una bosmina,pulga de agua).
-Origen del resultado: ejecución propia de la práctica, mediante tinción de una muestra de agua estancada, con azul de metileno y su posterior observación al microscopio.
+[Escribe aquí el resultado principal.]
 
-## 12. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
+## 11. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
-> Sube imágenes propias, pertinentes y tomadas de acuerdo con las normas del centro. No incluyas rostros, datos personales, etiquetas con información sensible ni material cuya fotografía esté prohibida. Si la evidencia procede de una preparación docente, una imagen de referencia o un vídeo, indícalo: no puede presentarse como una ejecución propia.
+> Aporta fotografías propias de las tareas que realizaste y que el centro autorizó fotografiar. No incluyas rostros, datos personales ni etiquetas con información sensible. No uses material docente, imágenes de referencia ni vídeos como evidencia propia. Si no realizaste la tarea o no está autorizada su fotografía, escribe «No aplica» y explica el motivo; no inventes ni sustituyas evidencias.
+>
+> Guarda las fotografías del alumnado en `docs/modulos/microbiologia-clinica/assets/P03/`, con los nombres previstos. Añádelas después de realizar la práctica; las rutas siguientes indican dónde se guardará cada archivo.
 
-### Imagen 1 — Proceso de tinción
+### Imagen 1 — Preparación del colorante
 
-![Proceso de tinción](../assets/P03/proceso_de_tincion_01.jpg)
+- **Archivo previsto:** `../assets/P03/01_preparacion_colorante.jpg`
+- **Texto alternativo:** Preparación autorizada de la solución de azul de metileno.
+- **Pie de foto:** [Describe la pesada y preparación de la solución; registra la concentración final indicada en la etiqueta.]
+- **Control de seguridad o calidad visible:** [Completa]
+- **Autoría:** [Propia / compartida con tu pareja]
+- **Imagen del alumnado:** [Añadir aquí después de la práctica o escribe «No aplica» si no preparaste la solución.]
 
-- **Pie de foto:** Qué se observa: preparación, adición del colorante o colocación del cubreobjetos.
-- **Medida de seguridad o calidad que demuestra:** La medida de seguridad que se observa en la foto es el uso de guantes de protección durante la manipulación del portaobjetos, la muestra biológica de agua estancada y el colorante fue lleno, lo cual proviene el contacto directo con posibles patógenos.
-- **Autoría y origen:** Propia
+### Imagen 2 — Proceso de tinción
 
-### Imagen 2 — Campo microscópico teñido
+- **Archivo previsto:** `../assets/P03/02_proceso_tincion.jpg`
+- **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.
+- **Pie de foto:** [Describe la aplicación del colorante y la preparación del portaobjetos.]
+- **Medida de seguridad o calidad que demuestra:** [Completa]
+- **Autoría:** [Propia / compartida con tu pareja]
+- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
-![Campo microscópico teñido](../assets/P03/campo_microscopico_tenido_02.jpg)
+### Imagen 3 — Campo microscópico teñido sin centrifugación
 
-- **Pie de foto:** Que se observa:Estructuras celulares, restos orgánicos y un organismo microscópico, procedente de una muestra de agua estancada teñida con azul de metileno. Aumento:40x.
-- **Elemento o contraste señalado:** Lo que podemos observar en la imagen es una Bosmina,pulga de agua, presente en la muestra de agua estancada, el cual está siendo apuntado con el manipulador del microscopio. Gracias a la atención de azul de metileno se logra un contraste.
-- **Origen de la imagen:** Observación propia
+- **Archivo previsto:** `../assets/P03/03_campo_tenido_sin_centrifugacion.jpg`
+- **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.
+- **Pie de foto:** [Describe el campo y registra el aumento utilizado.]
+- **Rasgo observado y limitación:** [Completa; evita identificar organismos sin evidencia suficiente]
+- **Autoría:** [Propia / compartida con tu pareja]
+- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
-### Imagen 3 — Comparación o resultado final
+### Imagen 4 — Proceso de centrifugación
 
-![Comparación o resultado final](../assets/P03/comparacion_o_resultado_final_03.jpg)
+- **Archivo previsto:** `../assets/P03/04_proceso_centrifugacion.jpg`
+- **Texto alternativo:** Tubo y centrífuga durante la preparación concentrada.
+- **Pie de foto:** [Indica el equipo y los parámetros validados por el centro; fotografía solo si está permitido y sin datos identificativos.]
+- **Control de seguridad o calidad visible:** [Completa]
+- **Autoría:** [Propia / compartida con tu pareja]
+- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó centrifugación.]
+- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
-- **Pie de foto:** Diferencia entre P02 y P03.Conclusión técnica evidencia:demuestra la necesidad de utilizar colorantes vitales en muestra acuosas transparentes para incrementar el contraste óptico y poder identificar morfologías celulares.
-- **Relación con la interpretación:** Como respalda:contrasta la muestra en fresco sin teñir frente a la teñida con azul de metileno.Demuestra que el azul de metileno es indispensable,ya que la muestra sin teñir carece del contraste necesario para visualizar la morfología del organismo.Como limita:el exceso de colorante o la precipitación en el fondo pueden enmascarar estructuras finas o microorganismos adyacente de menor tamaño.
-- **Autoría y origen:** Autoría propia,capturada directamente durante la observación microscópica.
+### Imagen 5 — Campo microscópico teñido con centrifugación
 
-## 13. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
+- **Archivo previsto:** `../assets/P03/05_campo_tenido_con_centrifugacion.jpg`
+- **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.
+- **Pie de foto:** [Describe el campo, identifica la fracción observada y registra el aumento.]
+- **Rasgo observado y limitación:** [Completa; no infieras movilidad ni viabilidad tras la concentración.]
+- **Autoría:** [Propia / compartida con tu pareja]
+- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó esta preparación.]
+- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+
+## 12. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| Dificultad para identificar el organismo | Falta de detalles suficientes para reconocerlo | Mejorar el enfoque y observar con distintos aumentos | Sí,limitó su identificación |
+| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
 
-## 14. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
+## 13. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los resultados de la tinción usando los controles de calidad, las observaciones y la comparación con P02. Explica qué información se hizo más visible, qué posible artefacto o limitación introdujo el colorante y por qué la tinción no permite por sí sola una identificación definitiva.
 
-La tinción con azul de metileno mejoró el contraste respecto a la muestra sin teñir,permitiendo observar mejor la forma del organismo y algunos detalles internos.Sin embargo,el exceso de colorante y. las partículas teñidas pudieron dificultar la observación.La tinción no permite identificarlo definitivamente.
+[Escribe aquí tu interpretación técnica.]
 
-## 15. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
+## 14. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
-Indica si alcanzaste el objetivo de preparar, observar y comparar una tinción vital con azul de metileno. Sustenta tu conclusión con evidencias concretas y menciona una limitación de la práctica o del material utilizado.
+Indica si alcanzaste el objetivo de preparar, observar y comparar la tinción vital directa con azul de metileno. Si realizaste la ruta centrifugada, describe por separado la preparación concentrada y teñida, y menciona sus límites. Sustenta tu conclusión con evidencias concretas.
 
-Se alcanzó el objetivo de preparar, observar y comparar la muestra teñida con azul de metileno. Se comprobó que la tinción mejoró el contraste y permitió distinguir mejor la forma del organismo y algunos detalles internos respecto a la preparación fresco. Como limitación, el exceso de colorante y la acumulación de partículas dificultaron parcialmente la observación y la identificación del organismo.
+[Escribe aquí tu conclusión.]
 
-## 16. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
+## 15. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con datos, observaciones o imágenes incluidas en tu cuaderno.
 
-1. **Procedimiento:** ¿Qué paso de la tinción exigió mayor control para obtener una preparación interpretable y segura, y cómo verificaste que se había realizado correctamente?
+1. **Procedimiento:** Al preparar o recibir la solución de azul de metileno al 0,5 % p/v, ¿qué comprobaste sobre la pesada, el volumen final de 100 mL, la etiqueta y la FDS? Si no la preparaste, indica quién proporcionó la solución y qué verificaste antes de usarla.
 
-   El paso que exigió mayor control fue añadir el azul de metileno de forma uniforme, evitando el exceso de colorante. Se comprobó que se había realizado más o menos correctamente, observando la preparación ya teñida al microscopio y pudimos observar que nos permitía distinguir mejor las estructuras. Durante el proceso se utilizaron guantes para trabajar de forma segura.
+   [Respuesta del alumnado]
 
-2. **Interpretación:** ¿Qué característica pudo observarse mejor tras añadir azul de metileno y qué cambio podría ser consecuencia del colorante, de una burbuja o de un artefacto?
+2. **Interpretación:** Compara los campos teñidos directo y tras centrifugación (imágenes 3 y 5), si realizaste ambas modalidades. ¿Qué diferencias de contraste o morfología observaste? Contrástalas con el anexo sin convertir la semejanza en una identificación confirmada; no infieras movilidad ni viabilidad tras centrifugar.
 
-   Tras añadir azul de metileno, se observó mejor la forma del organismo, su contorno y algunos detalles internos. Sin embargo, la zona demasiado oscura o las partículas teñidas podrían deberse al exceso de decolorante. Las burbujas o los artefactos de la aprobación también podrían confundirse con estructuras del organismo en la práctica anterior.
+   [Respuesta del alumnado]
 
-3. **Conclusiones:** A partir de la comparación con P02, ¿en qué situación elegirías una preparación en fresco y en cuál una tinción vital? Justifica tu decisión con tus resultados.
+3. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
 
-   Elegiría una preparación en fresco cuando quisiera observar los movimientos y el aspecto natural de los organismos, como la práctica anterior. En cambio, utilizaría una tinción vital con azul de metileno, cuando necesitará mejorar el contraste y distinguir mejor las formas y estructuras. En nuestra práctica, la tinción facilitó la observación. 
+   [Respuesta del alumnado]
 
-4. **Aprendizaje y transferencia:** ¿Qué medida de seguridad química o de calidad aplicarás de forma sistemática en futuras tinciones, y cómo evitará un error técnico o de interpretación?
+4. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
 
- Utilizaré siempre guantes y controlaré la cantidad de color añadido,siguiendo el procedimiento establecido. Así evitaré, contaminaciones, exceso de tinción y errores que puedan dificultar la observación e interpretación de la muestra.
+   [Respuesta del alumnado]
 
-## 17. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
+## 16. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | 01/10/2026 |
+| Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | Individual |
-| Modalidad y origen de la muestra o evidencia | Modalidad:ejecución propia de la práctica.Origen de la muestra:muestra de agua estancada recogida para su observación microscópica.Tipo de preparación:preparación con tinción vital mediante azul de metileno.Evidencia:observación directa al microscópio de la muestra teñida |
-| Reactivo y lote o referencia | Azul de metileno(no hay lote ni referencia) |
-| Controles | Reactivo correctamente identificado y apto para uso.Evidencia observada:Se comprobó que el reactivo era azul de metileno y que estaba en condiciones de uso.Resultado válido:Sí.Justificación:El color estaba correctamente identificado y permitió realizar la tinción.
- Preparación sin burbujas o artefactos limitantes.Evidencia observada:Se observo la preparación,comprobando que no hubiera burbujas que dificulten la visión(si que había alguna pero pequeña).Resultado válido:Sí,Justificación:Las burbujas pueden dificultar la observación de la muestra.
-Contraste suficiente para la observación.Evidencia observada:La muestra presentó una coloración azul que facilitó distinguir algunas estructuras.Resultado válido:Sí.Justificación:El azul de metileno aumenta el contraste y facilita la observación microscópica.
-Enfoque e iluminación adecuados.Evidencia observada:Se ajusto el enfoque y la iluminación del microscopio hasta conseguir una imagen clara.Resultado válido:Sí.Justificación:Permite observar mejor las estructuras presentes en la muestr.
-Gestión correcta de residuos y limpieza.Evidencia observada:Se limpiaron los materiales y se eliminaron los residuos siguiendo las normas del laboratorio.Resultado valido:Sí.Justificación:Evita contaminaciones y mantiene el puesto d triscado limpio y seguro.
-| Resultado | Contraste:bajo,se observaron los microorganismos con poco contraste.Mayor contraste gracias a la coloración azul.El colorante facilita distinguir las estructuras de la muestra |
-| Morfología o detalles visibles | Se apreciaba la forma general de algunos microorganismos.Se podían distinguir mejor algunas formas y detalles celulares.La tinción mejora la visualización de las estructuras |
-| Movimiento observado | Se podrán observar movimientos de algún microorganismo | Los movimientos eran difíciles de observar o no se apreciaban | La tinción puede alterar o impedir el movimiento natural de los microorganismos |
-| Facilidad de observación | Era más difícil observar algunas estructuras por la falta de contraste | Resultaba más fácil identificar formas por la coloración | El azul de metileno facilita la observación microscópica |
-| Limitaciones | El bajo contraste dificultaba observar algunos detalles | La tinción podía alterar las estructuras y dificultar la observación de movimientos | Cada técnica tiene sus ventajas y limitaciones |
-| Interpretación | La tinción con azul de metileno mejoró el contraste respecto a la muestra sin teñir,permitiendo observar mejor la forma del organismo y algunos detalles internos.Sin embargo,el exceso de colorante y. las partículas teñidas pudieron dificultar la observación.La tinción no permite identificarlo definitivamente |
-| Incidencias y acciones correctoras |Dificultad para identificar el organismo | Falta de detalles suficientes para reconocerlo | Mejorar el enfoque y observar con distintos aumentos | Sí,limitó su identificación |
-| Ruta de residuos aplicada | Se limpiaron los materiales y se eliminaron los residuos siguiendo las normas del laboratorio.El portaobjetos y cubreobjetos se eliminas en el contenedor amarillo.La pipeta pasteur y papel de filtro al contenedor asimilables a urbano |
-| Estado de entrega | Entregado |
+| Agrupamiento | [Individual / pareja; especifica] |
+| Modalidad y origen de la muestra o evidencia | [Completa] |
+| Reactivo y lote o referencia | [Completa] |
+| Controles | [Resume o enlaza al apartado 9.1] |
+| Resultado | [Resume o enlaza al apartado 10] |
+| Interpretación | [Resume o enlaza al apartado 13] |
+| Incidencias y acciones correctoras | [Resume o enlaza al apartado 12] |
+| Ruta de residuos aplicada | [Completa] |
+| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+
+## Referencia técnica
+
+- Sociedad Española de Enfermedades Infecciosas y Microbiología Clínica (SEIMC). *Procedimientos en Microbiología Clínica, n.º 30: Diagnóstico microbiológico de las infecciones gastrointestinales*, 2008, PNT-GE-03. [PDF](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia30.pdf) (consultado el 26/09/2026). Referencia de examen parasitológico fecal; no valida la muestra de agua ni la centrifugación docente descrita en esta ficha.
 
 ---
+
+## Anexo. Láminas de organismos microscópicos y microfauna de agua dulce
+
+Las láminas reúnen ejemplos de organismos que pueden aparecer en muestras de agua dulce: eucariotas unicelulares —rizópodos, flagelados, ciliados, algas unicelulares y diatomeas— y formas pluricelulares microscópicas o de pequeño tamaño —cladóceros, copépodos, rotíferos y algas pluricelulares—. Los dibujos y nombres sirven para comparar rasgos morfológicos y proponer identificaciones orientativas; la presencia depende de la muestra y no confirma por sí sola lo observado. Las capturas fueron proporcionadas como material docente y no muestran los datos de autoría ni la publicación original.
+
+![Láminas de referencia con categorías, dibujos y nombres de organismos unicelulares y pluricelulares de agua dulce](../assets/P02/anexo_microorganismos.jpg)
+
+*Figura. Láminas docentes de consulta morfológica; no son fotografías de la muestra examinada ni permiten confirmar una identificación.*
