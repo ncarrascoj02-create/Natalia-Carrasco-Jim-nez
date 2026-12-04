@@ -224,7 +224,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 2 — Proceso de tinción
 
 - **Archivo previsto:** `../assets/P03/02_proceso_tincion.jpg`
-- **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.
+- **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.![Aplicación del azul de metileno a la muestra en el portabjetos](../assets/P03/aplicacion_del_azul_de_metileno_en_el_portaobjetos_02.jpg)
 - **Pie de foto:** [Describe la aplicación del colorante y la preparación del portaobjetos.]
 - **Medida de seguridad o calidad que demuestra:** [Completa]
 - **Autoría:** [Propia / compartida con tu pareja]
@@ -233,7 +233,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 3 — Campo microscópico teñido sin centrifugación
 
 - **Archivo previsto:** `../assets/P03/03_campo_tenido_sin_centrifugacion.jpg`
-- **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.
+- **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.![Campo microscópico de la preparación teñida sin centrifugación](../assets/P03/campo_microscópico_teñido_sin_centrifugación_03.jpg)
 - **Pie de foto:** [Describe el campo y registra el aumento utilizado.]
 - **Rasgo observado y limitación:** [Completa; evita identificar organismos sin evidencia suficiente]
 - **Autoría:** [Propia / compartida con tu pareja]
@@ -242,7 +242,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 4 — Proceso de centrifugación
 
 - **Archivo previsto:** `../assets/P03/04_proceso_centrifugacion.jpg`
-- **Texto alternativo:** Tubo y centrífuga durante la preparación concentrada.
+- **Texto alternativo:** Tubo y centrífuga durante la preparación concentrada.![Proceso de centrifugación](../assets/P03/tubo_y_centrifugacion_durante_la_preparacion_concentrada_04.jpg)
 - **Pie de foto:** [Indica el equipo y los parámetros validados por el centro; fotografía solo si está permitido y sin datos identificativos.]
 - **Control de seguridad o calidad visible:** [Completa]
 - **Autoría:** [Propia / compartida con tu pareja]
@@ -252,7 +252,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 5 — Campo microscópico teñido con centrifugación
 
 - **Archivo previsto:** `../assets/P03/05_campo_tenido_con_centrifugacion.jpg`
-- **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.
+- **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.![Campo microscópico teñido con centrifugación](../assets/P03/campo_microscopico_de_la_preparacion_teñida_tras_centrifugacion_05.jpg)
 - **Pie de foto:** [Describe el campo, identifica la fracción observada y registra el aumento.]
 - **Rasgo observado y limitación:** [Completa; no infieras movilidad ni viabilidad tras la concentración.]
 - **Autoría:** [Propia / compartida con tu pareja]
