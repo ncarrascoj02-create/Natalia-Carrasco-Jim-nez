@@ -224,7 +224,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 2 — Proceso de tinción
 
 - **Archivo previsto:** `../assets/P03/02_proceso_tincion.jpg`
-- **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.![Aplicación del azul de metileno a la muestra en el portabjetos](../assets/P03/aplicacion_del_azul_de_metileno_en_el_portaobjetos_02.jpg)
+- **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.![Aplicación del azul de metileno a la muestra en el portabjetos](../assets/P03/aplicacion_del_azul_de_metileno_a_la_muestra_en_el_portaobjetos_02.jpg)
 - **Pie de foto:** [Describe la aplicación del colorante y la preparación del portaobjetos.]
 - **Medida de seguridad o calidad que demuestra:** [Completa]
 - **Autoría:** [Propia / compartida con tu pareja]
