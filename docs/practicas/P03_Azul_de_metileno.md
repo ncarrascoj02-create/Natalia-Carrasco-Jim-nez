@@ -219,7 +219,7 @@ Origen del resultado: ejecución propia de la práctica, mediante tinción de un
 - **Archivo previsto:** `../assets/P03/01_preparacion_colorante.jpg`
 - **Texto alternativo:** Preparación autorizada de la solución de azul de metileno.![Preparación del colorante](../assets/P03/preparacion_autorizada_de_la_solucion_de_azul_de_metileno_01.jpg)
 
-- **Pie de foto:** - Bote de azul de metileno utilizado para preparar la solución colorante de la práctica.
+- **Pie de foto:** Bote de azul de metileno utilizado para preparar la solución colorante de la práctica.
 - **Control de seguridad o calidad visible:** Se comprueba la identificación del reactivo y la información de su etiqueta.
 - **Autoría:** Propia 
 - **Imagen del alumnado:** Añadir la fotografía del bote de azul de metileno utilizado durante la práctica.
@@ -228,7 +228,7 @@ Origen del resultado: ejecución propia de la práctica, mediante tinción de un
 
 - **Archivo previsto:** `../assets/P03/02_proceso_tincion.jpg`
 - **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.![Aplicación del azul de metileno a la muestra en el portabjetos](../assets/P03/aplicacion_del_azul_de_metileno_a_la_muestra_en_el_portaobjetos_02.jpg)
-- **Pie de foto:** - Portaobjetos con la muestra de agua estancada teñida con azul de metileno y cubierta con un cubreobjetos, preparada para su observación al microscopio.
+- **Pie de foto:**  Portaobjetos con la muestra de agua estancada teñida con azul de metileno y cubierta con un cubreobjetos, preparada para su observación al microscopio.
 - **Medida de seguridad o calidad que demuestra:** Correcta preparación de la muestra, con el cubreobjetos colocado para facilitar la observación microscópica y evitar derrames.
 - **Autoría:** Propia
 - **Imagen del alumnado:** Añadir la fotografía del portaobjetos con la muestra teñida y el cubreobjetos.
@@ -237,7 +237,7 @@ Origen del resultado: ejecución propia de la práctica, mediante tinción de un
 
 - **Archivo previsto:** `../assets/P03/03_campo_tenido_sin_centrifugacion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.![Campo microscópico de la preparación teñida sin centrifugación](../assets/P03/campo_microscópico_teñido_sin_centrifugación_03.jpg)
-- **Pie de foto:** - Campo microscópico de la muestra de agua estancada teñida con azul de metileno, observado mediante microscopio óptico a un aumento de 4x, 10x y 40x.
+- **Pie de foto:** Campo microscópico de la muestra de agua estancada teñida con azul de metileno, observado mediante microscopio óptico a un aumento de 4x, 10x y 40x.
 - **Rasgo observado y limitación:** Se observan estructuras teñidas que presentan diferentes formas y tamaños. No es posible confirmar la identificación de microorganismos concretos únicamente por su morfología.
 - **Autoría:** Propia 
 - **Imagen del alumnado:** Añadir la fotografía del campo microscópico observado durante la práctica.
@@ -256,11 +256,11 @@ Origen del resultado: ejecución propia de la práctica, mediante tinción de un
 
 - **Archivo previsto:** `../assets/P03/05_campo_tenido_con_centrifugacion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.![Campo microscópico teñido con centrifugación](../assets/P03/campo_microscopico_de_la_preparacion_teñida_tras_centrifugacion_05.jpg)
-- **Pie de foto:** [Describe el campo, identifica la fracción observada y registra el aumento.]
-- **Rasgo observado y limitación:** [Completa; no infieras movilidad ni viabilidad tras la concentración.]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó esta preparación.]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** Campo microscópico de la muestra de agua estancada teñida con azul de metileno después de la centrifugación. Se observa la fracción concentrada de la muestra al microscopio óptico a un aumento de 10x y 40x.
+- **Rasgo observado y limitación:** Se observan estructuras teñidas de diferentes formas y tamaños, concentradas en el campo microscópico. No se puede confirmar la identificación de microorganismos concretos ni determinar su movilidad o viabilidad.
+- **Autoría:** Propia 
+- **Modalidad no realizada:** No aplica, ya que se realizó esta preparación mediante centrifugación y tinción.
+- **Imagen del alumnado:** Añadir la fotografía del campo microscópico de la muestra teñida después de la centrifugación.
 
 ## 12. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
