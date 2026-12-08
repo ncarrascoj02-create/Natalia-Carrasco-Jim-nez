@@ -219,10 +219,10 @@ Origen del resultado: ejecución propia de la práctica, mediante tinción de un
 - **Archivo previsto:** `../assets/P03/01_preparacion_colorante.jpg`
 - **Texto alternativo:** Preparación autorizada de la solución de azul de metileno.![Preparación del colorante](../assets/P03/preparacion_autorizada_de_la_solucion_de_azul_de_metileno_01.jpg)
 
-- **Pie de foto:** [Describe la pesada y preparación de la solución; registra la concentración final indicada en la etiqueta.]
-- **Control de seguridad o calidad visible:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica o escribe «No aplica» si no preparaste la solución.]
+- **Pie de foto:** - Bote de azul de metileno utilizado para preparar la solución colorante de la práctica.
+- **Control de seguridad o calidad visible:** Se comprueba la identificación del reactivo y la información de su etiqueta.
+- **Autoría:** Propia 
+- **Imagen del alumnado:** Añadir la fotografía del bote de azul de metileno utilizado durante la práctica.
 
 ### Imagen 2 — Proceso de tinción
 
