@@ -142,14 +142,14 @@ Esta ruta es una adaptación docente, no una tinción vital validada por el PNT.
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Muestra autorizada / preparación docente teñida / imagen o vídeo / otra; descríbela]
-- **Código o descripción de la muestra/material docente:** [Completa sin incluir datos personales o clínicos]
-- **Reactivo utilizado:** [Nombre, concentración indicada por el centro, lote o referencia si procede]
+- **Nombre y apellidos:** Natalia Carrasco Jiménez
+- **Fecha real de realización:** 01/10/2026
+- **Grupo:** 2º de Laboratorio Clínico y Biomédico 
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal que realizaste:** Teñir con azul de metileno la gota de agua estancada que deposito en el portaobjetos y visualizarla al microscopio.
+- **Modalidad realmente realizada:**  Preparación docente teñida 
+- **Código o descripción de la muestra/material docente:** Muestra de agua estancada procedente de una charca,utilizada como material docente para la práctica de tinción con azul de metileno y posterior observación microscópica.
+- **Reactivo utilizado:** Nombre:azul de metileno;concentración:no especificada;lote o referencia:no indicado.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -157,17 +157,18 @@ Esta ruta es una adaptación docente, no una tinción vital validada por el PNT.
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | [Completa] |
-| FDS y estado del reactivo | [Completa] |
-| EPI y medidas de seguridad aplicadas | [Completa] |
-| Estado del portaobjetos y cubreobjetos | [Completa] |
-| Aumento(s) utilizado(s) | [Completa] |
+| Autorización o modalidad segura de la muestra | Muestra de agua estancada de una charca utilizada con fines docentes.No es una muestra clínica. |
+| FDS y estado del reactivo | Se utilizó azul de metileno.Se comprobó su estado y aspecto antes de utilizarlo.No se dispone información sobre lote ni la concentración. |
+| EPI y medidas de seguridad aplicadas | Uso de bata y guantes.Se evitó el contacto directo con el colorante y se mantuvo limpia la zona de trabajo. |
+| Estado del portaobjetos y cubreobjetos | Portaobjetos y cubreobjetos limpios,secos y sin roturas visibles antes de realizar la preparación. |
+| Aumento(s) utilizado(s) | Objetivos de 10x y 40x  |
 
 ### 8.2 Hipótesis de comparación
 
 Antes de observar, indica qué diferencia esperas encontrar entre la preparación en fresco de P02 y la preparación teñida con azul de metileno. Si trabajaste con una imagen o preparación docente, formula la hipótesis a partir de la información disponible.
 
-[Escribe aquí tu hipótesis.]
+Se espera que en la preparación en fresco se observen los microorganismos en su estado natural,pudiendo apreciar mejor su movimiento,mientras que en la preparación teñida con azul de metileno se espera observar un mayor contraste y distinguir mejor algunas estructuras celulares. 
+
 
 ## 9. Controles y resultados de la tinción [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -175,19 +176,19 @@ Antes de observar, indica qué diferencia esperas encontrar entre la preparació
 
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
-| Reactivo correctamente identificado y apto para uso | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Preparación sin burbujas o artefactos limitantes | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Contraste suficiente para la observación | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Enfoque e iluminación adecuados | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Gestión correcta de residuos y limpieza | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Reactivo correctamente identificado y apto para uso | Se comprobó que el reactivo era azul de metileno y que estaba en condiciones de uso  | Sí | El color estaba correctamente identificado y permitió realizar la tinción |
+| Preparación sin burbujas o artefactos limitantes | Se observo la preparación, comprobando que no hubiera burbujas que dificulten la visión(si que había alguna pero pequeña)   | Sí | Las burbujas pueden dificultar la observación de la muestra |
+| Contraste suficiente para la observación | La muestra presentó una coloración azul que facilitó distinguir algunas estructuras | Sí | El azul de metileno aumenta el contraste y facilita la observación microscópica |
+| Enfoque e iluminación adecuados | Se ajusto el enfoque y la iluminación del microscopio hasta conseguir una imagen clara  | Sí | Permite observar mejor las estructuras presentes en la muestra |
+| Gestión correcta de residuos y limpieza | Se limpiaron los materiales y se eliminaron los residuos siguiendo las normas del laboratorio | Sí | Evita contaminaciones y mantiene el puesto de trabajo limpio y seguro |
 
 ### 9.2 Registro de hallazgos
 
 | Campo o elemento observado | Aspecto tras la tinción | ¿Qué detalle permite apreciar? | Limitación o duda |
 |---|---|---|---|
-| [Observación 1] | [Completa] | [Completa] | [Completa] |
-| [Observación 2] | [Completa] | [Completa] | [Completa] |
-| [Observación 3] | [Completa] | [Completa] | [Completa] |
+| Observación 1 | Portaobjetos con una gota de muestra teñida intensamente de azul de metileno y cubierta con un cubreobjetos | Permite comprobar el montaje correcto en fresco, el volumen del colorante utilizado y la ausencia de burbujas grandes de la extensión  |No permite analizar estructuras celulares ni microorganismos al tratarse de una observación a simple vista, sin microscopio |
+| Observación 2 | Fondo violeta/azulado, con restos orgánicos, destacando resto vegetal con zonas amarillentas y azuladas | Permite diferenciar la morfología externa, contornos de la estructura central y el contraste del fondo respecto a los detritos |Al ser un tinte básico general, no tiene especificidad estricta para definir la especie exacta o determinar si se ha teñido por completo |
+| Observación 3 | Campo superior:muestra en fresco transparente/amarillenta sin contraste | Permite contrastar directamente el aumento estructural del elemento biológico tras aplicar el colorante respecto a la muestra sin teñir | La tinción en masa del fondo dificulta la visualización clarade estructuras bacterianas muy pequeñas por acumulación de precipitado |
 
 ## 10. Comparación con la observación en fresco [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
