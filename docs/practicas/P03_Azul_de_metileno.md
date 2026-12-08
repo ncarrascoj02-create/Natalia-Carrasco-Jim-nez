@@ -315,10 +315,10 @@ Teñida y centrifugada: cuando el objetivo sea concentrar el material y, además
 | Agrupamiento | Individual |
 | Modalidad y origen de la muestra o evidencia |Modalidad:ejecución propia de la práctica.Origen de la muestra:muestra de agua estancada recogida para su observación microscópica.Tipo de preparación:preparación con tinción vital mediante azul de metileno.Evidencia:observación directa al microscópio de la muestra teñida  |
 | Reactivo y lote o referencia | Azul de metileno(no hay lote ni referencia) |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 10] |
-| Interpretación | [Resume o enlaza al apartado 13] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 12] |
+| Controles |Se comprobaron los materiales, los reactivos, la identificación y las condiciones de trabajo (apartado 9.1). |
+| Resultado | Se observó la muestra de agua estancada al microscopio, registrando las estructuras visibles (apartado 10). |
+| Interpretación | La tinción con azul de metileno permitió mejorar el contraste y observar mejor algunas estructuras (apartado 13) |
+| Incidencias y acciones correctoras | No se registraron incidencias importantes durante la práctica |
 | Ruta de residuos aplicada |Se limpiaron los materiales y se eliminaron los residuos siguiendo las normas del laboratorio.El portaobjetos y cubreobjetos se eliminas en el contenedor amarillo.La pipeta pasteur y papel de filtro al contenedor asimilables a urbano  |
 | Estado de entrega | Entregado |
 
