@@ -290,7 +290,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 2. **Interpretación:** Compara los campos teñidos directo y tras centrifugación (imágenes 3 y 5), si realizaste ambas modalidades. ¿Qué diferencias de contraste o morfología observaste? Contrástalas con el anexo sin convertir la semejanza en una identificación confirmada; no infieras movilidad ni viabilidad tras centrifugar.
 
-   [Respuesta del alumnado]
+   Al comparar las preparaciones teñidas directamente y las realizadas después de la centrifugación, podemos observar diferencias en la cantidad de material presente en el campo microscópico y en su distribución. La tinción con azul de metileno permite aumentar el contraste y observar mejor algunos detalles de las estructuras presentes en la muestra. En la preparación centrifugada se puede observar una mayor concentración de material en determinadas zonas. Sin embargo, las semejanzas con las imágenes del anexo no permiten confirmar la identificación de microorganismos concretos. Tampoco podemos determinar su movilidad o viabilidad después de la centrifugación.
 
 3. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
 
