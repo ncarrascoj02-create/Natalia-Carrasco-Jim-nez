@@ -286,7 +286,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** Al preparar o recibir la solución de azul de metileno al 0,5 % p/v, ¿qué comprobaste sobre la pesada, el volumen final de 100 mL, la etiqueta y la FDS? Si no la preparaste, indica quién proporcionó la solución y qué verificaste antes de usarla.
 
-   [Respuesta del alumnado]
+   Para preparar la solución de azul de metileno al 0,5 % p/v, comprobamos previamente la autorización docente, la ficha de datos de seguridad (FDS) y el protocolo del centro. Nos colocamos el equipo de protección individual (EPI) y reunimos el material necesario. Pesamos 0,50 g de azul de metileno en polvo y lo disolvimos en una pequeña cantidad de agua destilada. Después, transferimos la solución a un matraz aforado y completamos con agua destilada hasta alcanzar un volumen final de 100 mL. Finalmente, homogeneizamos la mezcla y comprobamos que la etiqueta incluyera el nombre del colorante, la concentración, la fecha, el responsable y las condiciones de conservación.
 
 2. **Interpretación:** Compara los campos teñidos directo y tras centrifugación (imágenes 3 y 5), si realizaste ambas modalidades. ¿Qué diferencias de contraste o morfología observaste? Contrástalas con el anexo sin convertir la semejanza en una identificación confirmada; no infieras movilidad ni viabilidad tras centrifugar.
 
