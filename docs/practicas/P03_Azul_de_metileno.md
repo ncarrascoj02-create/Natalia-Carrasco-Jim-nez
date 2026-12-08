@@ -298,7 +298,12 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 4. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
 
-   [Respuesta del alumnado]
+   Elegiría cada modalidad dependiendo de lo que quisiera observar:
+
+Sin tinción y sin centrifugar: para observar la muestra tal como se encuentra originalmente, sin modificarla, y estudiar su aspecto general.
+Sin tinción y centrifugada: para concentrar el material de la muestra y facilitar la observación de elementos que podrían encontrarse en poca cantidad.
+Teñida y sin centrifugar: para mejorar el contraste y observar mejor las características morfológicas del material presente en la muestra.
+Teñida y centrifugada: cuando el objetivo sea concentrar el material y, además, mejorar su contraste mediante el colorante.
 
 ## 16. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
