@@ -62,7 +62,7 @@ Al finalizar, el alumnado deberá ser capaz de:
 
 Completa antes de empezar:
 
-> Mi objetivo técnico en esta práctica es [escribe una acción observable y segura que quieras realizar o comprender].
+> Mi objetivo técnico en esta práctica es Mi objetivo técnico en esta práctica es aprender a realizar correctamente tres técnicas de siembra bacteriana (estría en superficie inclinada, picadura en tubo recto y picadura seguida de estría), utilizando adecuadamente el material y manteniendo una correcta técnica asépticas.
 
 ---
 
