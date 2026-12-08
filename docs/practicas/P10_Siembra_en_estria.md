@@ -107,11 +107,11 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 - **Nombre y apellidos:** Natalia Carrasco Jiménez
 - **Fecha de ejecución:** 4/11/2026
 - **Fecha de lectura, si procede:** 5/11/2026
-- **Grupo:** En pareja,con Cristina Llamazares Santiago 
+- **Grupo:** 2º de Laboratorio Clínico y Biomédico
 - **Pareja de trabajo, si procede:** En pareja, con Cristina Llamazares Santiago
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada; indica si fue individual o por parejas]
-- **Código autorizado del cultivo de trabajo de P08 y de la placa:** [Completa sin incluir datos sensibles]
+- **Rol o tarea principal que realizaste:** Participé en la preparación del material, la realización de la siembra en estría y la observación del resultado junto con mi compañera.
+- **Modalidad realmente realizada:** Ejecución práctica por parejas bajo la supervisión del docente.
+- **Código autorizado del cultivo de trabajo de P08 y de la placa:** P08. Código específico de la placa:14/10 N y C Agar nutritivo
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -121,13 +121,14 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Asa de siembra, gradilla, tubos con bacillus sembrado y placas con agar donde vamos a sembrar. |
+| Equipos | Estufa de incubación y mechero Bunsen. |
+| Reactivos/materiales | Cultivo líquido de P08, placa de Petri con medio de cultivo sólido y desinfectante. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Material desechable contaminado | Biológicos o infecciosos |
+| Papel o material de antorcha sin contaminación biológica | Urbano o asimilable a urbano |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -137,9 +138,9 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Cálculos (si procede) | No aplica, ya que en esta práctica no fue necesario realizar cálculos. |
+| Configuración de equipos (si procede) | Se utilizó una estufa de incubación. La temperatura y el tiempo de incubación fueron los establecidos por el docente para el cultivo utilizado. A 37ºC durante 60 minutos. |
+| Características del producto o resultado final | Se realizó una siembra en estría sobre un medio de cultivo sólido a partir del cultivo líquido P08. El objetivo era distribuir progresivamente el microorganismo por la superficie del agar para favorecer la separación de las células y obtener colonias aisladas. La lectura se realizó al día siguiente, el 5/11/2026. La identificación del microorganismo no puede establecerse únicamente por su aspecto macroscópico. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -149,43 +150,52 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 ![Preparación segura](../assets/P10/preparacion_segura_01.jpg)
 
-- **Pie de foto:** [Qué se observa: EPI, puesto desinfectado, placa etiquetada o material dispuesto]
-- **Control de seguridad o trazabilidad que demuestra:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:** En la imagen podemos observar el material preparado para realizar la siembra en estría, junto con la placa de Petri y los elementos necesarios.
+- **Control de seguridad o trazabilidad que demuestra:** Muestra la preparación del puesto de trabajo y la organización del material antes de comenzar la práctica.
+- **Autoría:** Compartida con mi compañera Cristina Llamazares Santiago.
 
 ### Imagen 2 — Patrón de siembra
 
 ![Patrón de siembra](../assets/P10/patron_de_siembra_o_demostracion_02.jpg)
 
-- **Pie de foto:** [Qué se observa durante la estría]
-- **Decisión técnica asociada:** [Completa]
-- **Origen de la imagen:** [Ejecución propia supervisada; indica quién la tomó]
+- **Pie de foto:** En la imagen se muestra la realización de la siembra en estría sobre la superficie del medio de cultivo sólido, distribuyendo el inóculo mediante un recorrido en zigzag.
+- **Decisión técnica asociada:** Se realizó la estría de forma progresiva para repartir el inóculo y favorecer la separación de las posibles colonias.
+- **Origen de la imagen:** Ejecución propia supervisada, realizada por parejas. Fotografía tomada durante la práctica.
 
 ### Imagen 3 — Lectura macroscópica
 
 ![Lectura macroscópica](../assets/P10/lectura_macroscopica_o_resultado_docente_03.jpg)
 
-- **Pie de foto:** [Patrón, aspecto general o resultado que se interpreta]
-- **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita la conclusión]
-- **Autoría y origen:** [Completa]
+- **Pie de foto:** En la imagen podemos observar la placa de Petri después del periodo de incubación, donde se muestra el resultado macroscópico de la siembra realizada.
+- **Relación con el resultado principal:** La observación de la placa permite valorar si ha existido crecimiento y cómo se distribuye sobre el medio. Sin embargo, no permite identificar de forma definitiva el microorganismo.
+- **Autoría y origen:** Fotografía propia o compartida con mi compañera, correspondiente a la lectura de la práctica del 5/11/2026.
+
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | No se observaron problemas durante el procedimiento | Se siguieron las indicaciones del profesor y las normas de seguridad del laboratorio | No se registraron incidencias que afectaran al resultado |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad de la técnica y el patrón de crecimiento observado. Explica qué controles apoyan la lectura, qué incidencia podría explicar un resultado no esperado y por qué una descripción macroscópica no permite identificar de forma definitiva un microorganismo ni declarar pureza sin controles posteriores.
 
-[Escribe aquí tu interpretación técnica.]
+En esta práctica realizamos una siembra en estría para distribuir el microorganismo sobre la superficie de un medio de cultivo sólido.
+El objetivo de esta técnica es conseguir separar progresivamente los microorganismos para favorecer la aparición de colonias aisladas.
+La calidad de la siembra depende de realizar correctamente las estrías, mantener las condiciones de esterilidad y evitar contaminar la placa durante su manipulación.
+Los controles de identificación, trazabilidad y conservación del material ayudan a garantizar que el procedimiento se realiza correctamente.
+Si aparecieran colonias con diferentes aspectos, podría deberse a que el cultivo inicial contiene distintos microorganismos o a una posible contaminación durante la práctica. Para comprobarlo serían necesarios otros controles.
+Por tanto, aunque la observación de las colonias permite valorar el crecimiento, no es suficiente para identificar definitivamente una bacteria ni para asegurar que el cultivo es puro. Serían necesarias pruebas posteriores de identificación.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora si alcanzaste el objetivo de realizar una siembra en estría simple o continua de forma segura. Relaciona razonadamente el objetivo con el procedimiento y el resultado registrado; identifica cualquier limitación o resultado pendiente.
 
-[Escribe aquí tu conclusión.]
+En esta práctica realizamos una siembra en estría sobre un medio de cultivo sólido a partir del cultivo líquido P08, trabajando por parejas y bajo la supervisión del profesor.
+Aprendimos a preparar el material, realizar la siembra y distribuir el inóculo sobre la superficie del agar.
+La técnica permite favorecer la separación de los microorganismos y obtener colonias aisladas, siempre que se realice correctamente y se mantengan las condiciones de seguridad y esterilidad.
+Como conclusión, conseguimos trabajar la técnica de siembra en estría y comprender su utilidad en el laboratorio de Microbiología. La identificación definitiva y la pureza del cultivo requieren pruebas adicionales.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -193,19 +203,19 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento.** ¿Por qué es crítico el tiempo de enfriamiento del asa de siembra tras esterilizarla a la llama, y cómo te aseguraste de hacerlo correctamente sin comprometer la zona de esterilidad?
 
-[Respuesta del alumnado]
+Es importante dejar enfriar el asa después de esterilizarla porque, si está demasiado caliente, puede matar los microorganismos que queremos sembrar. Para evitarlo, hay que esperar a que se enfríe antes de recoger el inóculo, siguiendo las indicaciones del profesor y sin tocar superficies que puedan contaminarla.
 
 **2. Interpretación.** Si aparecen colonias con morfologías claramente distintas a lo largo de las estrías, ¿qué evidencia visual te ayudaría a discernir si el cultivo líquido original era mixto o si hubo una contaminación ambiental durante la apertura de la placa?
 
-[Respuesta del alumnado]
+Observaría si las colonias de aspecto diferente aparecen repartidas por las distintas zonas de la placa o si se encuentran aisladas en una zona concreta. También compararía el resultado con los controles de cultivo y las condiciones de trabajo. Sin embargo, solo con la imagen no se puede saber con seguridad si el cultivo original era mixto o si hubo contaminación.
 
 **3. Conclusiones.** Basándote en la presencia, cantidad y separación de las colonias aisladas, ¿qué puedes concluir de forma definitiva sobre la viabilidad y la concentración del cultivo líquido de partida?
 
-[Respuesta del alumnado]
+Si aparecen colonias, podemos decir que había microorganismos viables capaces de crecer en las condiciones utilizadas. Sin embargo, no podemos conocer la concentración exacta del cultivo inicial únicamente observando la placa. Para calcularla sería necesario realizar una dilución y un recuento de colonias.
 
 **4. Aprendizaje y transferencia.** Si tuvieras que redactar el Procedimiento Normalizado de Trabajo (PNT) para enseñar esta siembra continua a un técnico recién contratado, ¿qué «vicio» procedimental o error de postura destacarías como el más urgente de prevenir desde el primer intento?
 
-[Respuesta del alumnado]
+Destacaría la importancia de no tocar con el asa los bordes de la placa ni otras superficies que puedan contaminarla. También evitaría mantener la placa abierta durante demasiado tiempo y realizar movimientos bruscos. Es fundamental trabajar con cuidado y mantener una buena organización para evitar contaminaciones.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -214,15 +224,15 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Identificador de práctica | `P10` |
 | Fecha de ejecución / lectura | [Completa] |
 | UD / RA / CE | `UD3 / RA04 / CE04.a–CE04.e` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Placa, medio y referencia autorizada | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias, medidas y escalado | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y estado final de la placa | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | En pareja, con Cristina Llamazares Santiago |
+| Modalidad y origen del material o evidencia | Ejecución práctica supervisada a partir del cultivo líquido de trabajo P08. |
+| Placa, medio y referencia autorizada | Placa de Petri con medio de cultivo sólido y cultivo de trabajo P08. Código específico de placa pendiente de comprobar. |
+| Controles | Se comprobó la identificación del material, la preparación del puesto, el uso de EPI y la correcta realización de la técnica bajo supervisión. |
+| Resultado | Siembra en estría realizada y placa observada después de la incubación. |
+| Interpretación | La técnica permite favorecer la separación de los microorganismos y obtener colonias aisladas. |
+| Incidencias, medidas y escalado | No se registraron incidencias durante la práctica, según las observaciones disponibles. |
+| Ruta de residuos y estado final de la placa | Los residuos se depositaron según las indicaciones del centro. La placa de cultivo debe mantenerse cerrada y gestionarse como residuo biológico según el protocolo del laboratorio. |
+| Estado de entrega | Entregado |
 
 ## 16. Fuentes técnicas y documentales
 
