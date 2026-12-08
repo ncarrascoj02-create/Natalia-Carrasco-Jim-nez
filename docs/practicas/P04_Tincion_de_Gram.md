@@ -113,13 +113,14 @@ Enumera los materiales y equipos previstos para teñir colonias autorizadas. Inc
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador, cubeta u otro] |
-| Equipos | [Microscopio y objetivo; mechero Bunsen solo si está autorizado] |
-| Reactivos/materiales | [Colonia y código docente, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI, recipiente de residuos] |
+| Instrumental | Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador y cubeta de recogida. |
+| Equipos | Microscopio y objetivo; mechero Bunsen |
+| Reactivos/materiales | Colonia didáctica, suero fisiológico estéril, agua destilada, kit y reactivos concretos(cristal violeta, kilogramos,decolorante y safranina), EPI, recipiente de residuos. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| Portaobjetos y colorantes (residuo químico ) [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Portaobjetos |  Punzocortantes |
+|Restos de colorantes | Químicos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -129,9 +130,9 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | No previstos para la tinción; «No aplica» |
-| Configuración de equipos (si procede) | [Microscopio, objetivos usados, aceite de inmersión si procede y ajustes relevantes] |
-| Características del producto o resultado final | [Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones] |
+| Cálculos (si procede) | No aplica |
+| Configuración de equipos (si procede) | Se utilizó un microscopio óptico para observar la preparación, comenzando por aumentos pequeños y aumentando progresivamente. Se utilizó el objetivo de inmersión de 100× si estuvo disponible. |
+| Características del producto o resultado final | Se realizó una preparación a partir de una colonia para aplicar la tinción de Gram. Se siguió la secuencia de colorantes: cristal violeta, Lugol, decolorante y safranina. La finalidad fue observar la reacción tintorial y la morfología bacteriana. No se dispone de datos suficientes para indicar el resultado Gram positivo o negativo ni para identificar la especie. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -143,8 +144,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colonia_didactica_asignada_01.jpg)
 
-**Pie de foto técnico:** [Describe la colonia y añade su código docente, sin datos sensibles.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja / material docente autorizado]
+**Pie de foto técnico:** Se observa la colonia bacteriana utilizada como material de partida para realizar la tinción de Gram. No se dispone del código de identificación de la cepa.
+**Autoría y procedencia:** Material docente autorizado
 
 ### Imagen 2 — Preparación del frotis
 
@@ -152,8 +153,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Preparación del frotis a partir de la colonia didáctica](../assets/P04/preparacion_frotis_desde_colonia_02.jpg)
 
-**Pie de foto técnico:** [Describe la preparación real del frotis y el paso de fijación aplicado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Se observa la preparación del frotis bacteriano sobre el portaobjetos, extendiendo una pequeña cantidad de muestra para conseguir una capa fina y uniforme antes de realizar la tinción.
+**Autoría y procedencia:** Compartida con la pareja
 
 ### Imagen 3 — Aplicación de colorantes y mordiente
 
@@ -161,8 +162,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
 
-**Pie de foto técnico:** [Describe la fase de tinción que realmente se observa.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Se observa la aplicación de los reactivos de la tinción de Gram sobre el portaobjetos colocado en el puente de tinción. Esta fase permite aplicar el colorante primario y el mordiente.
+**Autoría y procedencia:** Compartida con la pareja
 
 ### Imagen 4 — Decoloración y contraste
 
@@ -170,8 +171,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/P04/decoloracion_y_safranina_04.jpg)
 
-**Pie de foto técnico:** [Describe la decoloración y/o el contraste sin anticipar el resultado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Se observa la fase de decoloración y aplicación de la safranina, que actúa como colorante de contraste y permite diferenciar las bacterias según su respuesta tintorial.
+**Autoría y procedencia:** Compartida con la pareja
 
 ### Imagen 5 — Campo microscópico de la preparación teñida a 40x
 
@@ -179,8 +180,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
 
-**Pie de foto técnico:** [Describe el campo y registra el objetivo y el aumento observado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Se muestra un campo microscópico de la preparación teñida, observado con el objetivo de 40×. Esta observación permite examinar la distribución y morfología general del material presente.
+**Autoría y procedencia:** Compartida con la pareja
 
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 
@@ -188,26 +189,33 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
 
-**Pie de foto técnico:** [Describe el campo y registra el objetivo, el aumento y si utilizaste aceite de inmersión.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Se observa la preparación teñida mediante el objetivo de 100× del microscopio óptico. Este aumento permite examinar con mayor detalle la morfología, agrupación y coloración de las bacterias. El aceite de inmersión se utilizará únicamente si se empleó realmente.
+**Autoría y procedencia:** Compartida con la pareja
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | No se identificaron problemas durante el procedimiento | Mantener el orden de los pasos y controlar los tiempos de cada reactivo. | No se puede determinar si hubo alguna alteración sin revisar la preparación. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la morfología, disposición y reacción tintorial observadas. Explica si los controles permiten aceptar la práctica, qué efecto tendría una sobredecoloración o una decoloración insuficiente y por qué el resultado no equivale a una identificación definitiva de especie.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción de Gram permite diferenciar las bacterias según las características de su pared celular. Las bacterias Gram positivas aparecen de color violeta porque retienen el cristal violeta después de la decoloración. En cambio, las Gram negativas pierden el colorante principal y se tiñen de rosa o rojo por la safranina.
+También permite observar la morfología y la agrupación de las bacterias, por ejemplo, si tienen forma de cocos o bacilos y si aparecen agrupadas en cadenas, parejas o racimos.
+Los controles de Gram positivos y negativos permiten comprobar que la tinción se ha realizado correctamente. Si se produce una sobredecoloración, algunas bacterias Gram positivas pueden aparecer como Gram negativas. Si la decoloración es insuficiente, algunas Gram negativas pueden conservar el color violeta.
+La edad del cultivo y el estado de las bacterias también pueden influir en la coloración.
+Esta técnica no permite identificar de forma definitiva la especie bacteriana, por lo que sería necesario realizar otras pruebas, como pruebas bioquímicas o métodos de identificación específicos.
+Limitación: No se dispone de información suficiente sobre los controles ni sobre el código de la cepa para confirmar una identificación bacteriana.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente en qué medida el procedimiento aplicado y el resultado obtenido permitieron alcanzar el objetivo de realizar una tinción de Gram interpretable. Apoya la valoración en tus evidencias e indica una limitación relevante.
 
-[Escribe aquí tu conclusión.]
+Con esta práctica se ha trabajado la técnica de tinción de Gram, aprendiendo a preparar un frotis, aplicar los diferentes reactivos y observar la preparación mediante el microscopio óptico.
+Esta técnica es importante en microbiología porque permite diferenciar las bacterias Gram positivas y Gram negativas, además de observar su morfología y agrupación.
+Como limitación, es necesario disponer de controles válidos y de una preparación correctamente realizada para poder interpretar los resultados con seguridad. Además, la tinción de Gram no permite identificar por sí sola la especie bacteriana.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -215,19 +223,19 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento:** ¿Qué paso de la secuencia de Gram consideras más determinante para no alterar la reacción tintorial y cómo verificaste que se controló adecuadamente?
 
-   [Respuesta del alumnado]
+   Considero que la decoloración es el paso más importante, porque determina si las bacterias conservan o pierden el cristal violeta. Si se realiza durante demasiado tiempo puede producir una sobredecoloración, y si dura muy poco puede provocar una decoloración insuficiente. Para evitarlo, es importante respetar el tiempo indicado y seguir las instrucciones del kit.
 
 **2. Interpretación — Sobre la edad del cultivo:** ¿De qué manera la edad o el estado fisiológico de la colonia empleada puede modificar la respuesta tintorial esperada en bacterias Gram positivas?
 
-   [Respuesta del alumnado]
+   La edad del cultivo puede modificar la respuesta de las bacterias Gram positivas porque, cuando son muy antiguas, su pared celular puede deteriorarse. Esto puede hacer que pierdan parte del cristal violeta y aparezcan con una coloración rosada, aunque normalmente sean Gram positivas.
 
 **3. Conclusiones — Sobre el alcance diagnóstico:** Más allá de orientar el grupo tintorial y la morfología, ¿qué información crítica sobre la cepa no puede obtenerse mediante esta técnica y qué pruebas posteriores requeriría?
 
-   [Respuesta del alumnado]
+   La tinción de Gram no permite conocer la especie exacta de la bacteria, su sensibilidad a los antibióticos ni todas sus características metabólicas. Para obtener esa información sería necesario realizar pruebas bioquímicas, pruebas de identificación y un antibiograma para conocer su sensibilidad a los antibióticos.
 
 **4. Aprendizaje y transferencia — Sobre otras técnicas:** De las habilidades desarrolladas al preparar el frotis y controlar tiempos críticos en Gram, ¿cuáles consideras directamente transferibles a otras tinciones diferenciales (como Ziehl-Neelsen)?
 
-   [Respuesta del alumnado]
+   Las habilidades que se pueden utilizar en otras tinciones son preparar un frotis fino y uniforme, dejarlo secar correctamente, realizar una fijación adecuada, respetar los tiempos de los reactivos y lavar la preparación con cuidado. Estas habilidades también son importantes en la tinción de Ziehl-Neelsen, que permite identificar bacterias ácido-alcohol resistentes.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -237,13 +245,13 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Fecha | 25/11/2026 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
 | Agrupamiento | En pareja; con Cristina Llamazares Santiago |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Kit, reactivos y lotes o referencias | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Modalidad y origen del material o evidencia | Práctica de tinción de Gram con material docente. |
+| Kit, reactivos y lotes o referencias | Kit de tinción de Gram: cristal violeta, Lugol, decolorante y safranina. No se dispone de los datos de lote y caducidad. |
+| Controles | No se dispone de información sobre controles positivos y negativos utilizados, por lo que no se puede confirmar su validez. |
+| Resultado | Preparación teñida mediante la técnica de Gram y observación microscópica. |
+| Interpretación |Técnica utilizada para diferenciar bacterias Gram positivas y Gram negativas y observar su morfología.  |
+| Incidencias y acciones correctoras | No se dispone de incidencias documentadas. |
+| Ruta de residuos aplicada | Separación del vidrio, material potencialmente contaminado y líquidos con colorantes según las indicaciones. |
+| Estado de entrega | Entregado |
 
 ---
