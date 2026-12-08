@@ -194,17 +194,19 @@ Se espera que en la preparación en fresco se observen los microorganismos en su
 
 | Aspecto comparado | P02 — Observación de agua estancada mediante preparación en fresco | P03 — Tinción vital directa / preparación concentrada teñida | Interpretación de la diferencia |
 |---|---|---|---|
-| Contraste | [Completa] | [Completa] | [Completa] |
-| Morfología o detalles visibles | [Completa] | [Completa] | [Completa] |
-| Movimiento observado (solo modalidad sin centrifugación) | [Completa] | [Completa] | [Completa] |
-| Facilidad de observación | [Completa] | [Completa] | [Completa] |
-| Limitaciones | [Completa] | [Completa] | [Completa] |
+| Contraste | Bajo,se observaron los microorganismos con poco contraste  |Mayor contraste gracias a la coloración azul   | El colorante facilita distinguir las estructuras de la muestra |
+| Morfología o detalles visibles |Se apreciaba la forma general de algunos microorganismos  | Se podían distinguir mejor algunas formas y detalles celulares |La tinción mejora la visualización de las estructuras  |
+| Movimiento observado (solo modalidad sin centrifugación) | Se podrán observar movimientos de algún microorganismo  | Los movimientos eran difíciles de observar o no se apreciaban  | La tinción puede alterar o impedir el movimiento natural de los microorganismos  |
+| Facilidad de observación | Era más difícil gobernarte algunas estructuras por la falta de contraste   | Resultaba más fácil identificar formas por la coloración | El azul de metileno facilita la observación microscópica |
+| Limitaciones | El bajo contraste dificultaba observar algunos detalles  | La tinción podía alterar las estructuras y dificultar la observación de movimientos  | Cada técnica tiene sus ventajas y limitaciones |
 
 ### Resultado principal
 
 Resume qué aportó la tinción a la observación y qué información debe interpretarse con cautela. Indica expresamente si el resultado procede de una ejecución propia, una preparación docente o material audiovisual.
 
-[Escribe aquí el resultado principal.]
+La tinción con azul de metileno permitió mejorar el contraste y facilitar la observación de las estructuras presentes en la muestra de agua estancada.Se distinguió en elaboración de forma ovalada y aparentes partículas y restos.Sin embargo,la coloración puede alterar el aspecto natural de los organismos, por lo que no se puede identificar con seguridad su especie (fuente creemos que puede ser una bosmina,pulga de agua).
+Origen del resultado: ejecución propia de la práctica, mediante tinción de una muestra de agua estancada, con azul de metileno y su posterior observación al microscopio.
+
 
 ## 11. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -264,19 +266,19 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| Dificultad para identificar el organismo |Falta de detalles suficientes para reconocerlo  | Mejorar el enfoque y observar con distintos aumentos  |Sí,limitó su identificación  |
 
 ## 13. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los resultados de la tinción usando los controles de calidad, las observaciones y la comparación con P02. Explica qué información se hizo más visible, qué posible artefacto o limitación introdujo el colorante y por qué la tinción no permite por sí sola una identificación definitiva.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción con azul de metileno mejoró el contraste respecto a la muestra sin teñir,permitiendo observar mejor la forma del organismo y algunos detalles internos.Sin embargo,el exceso de colorante y. las partículas teñidas pudieron dificultar la observación.La tinción no permite identificarlo definitivamente.
 
 ## 14. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y comparar la tinción vital directa con azul de metileno. Si realizaste la ruta centrifugada, describe por separado la preparación concentrada y teñida, y menciona sus límites. Sustenta tu conclusión con evidencias concretas.
 
-[Escribe aquí tu conclusión.]
+Se alcanzó el objetivo de preparar, observar y comparar la muestra teñida con azul de metileno. Se comprobó que la tinción mejoró el contraste y permitió distinguir mejor la forma del organismo y algunos detalles internos respecto a la preparación fresco. Como limitación, el exceso de colorante y la acumulación de partículas dificultaron parcialmente la observación y la identificación del organismo.
 
 ## 15. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -303,17 +305,17 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 01/10/2026 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de la muestra o evidencia | [Completa] |
-| Reactivo y lote o referencia | [Completa] |
+| Agrupamiento | Individual |
+| Modalidad y origen de la muestra o evidencia |Modalidad:ejecución propia de la práctica.Origen de la muestra:muestra de agua estancada recogida para su observación microscópica.Tipo de preparación:preparación con tinción vital mediante azul de metileno.Evidencia:observación directa al microscópio de la muestra teñida  |
+| Reactivo y lote o referencia | Azul de metileno(no hay lote ni referencia) |
 | Controles | [Resume o enlaza al apartado 9.1] |
 | Resultado | [Resume o enlaza al apartado 10] |
 | Interpretación | [Resume o enlaza al apartado 13] |
 | Incidencias y acciones correctoras | [Resume o enlaza al apartado 12] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Ruta de residuos aplicada |Se limpiaron los materiales y se eliminaron los residuos siguiendo las normas del laboratorio.El portaobjetos y cubreobjetos se eliminas en el contenedor amarillo.La pipeta pasteur y papel de filtro al contenedor asimilables a urbano  |
+| Estado de entrega | Entregado |
 
 ## Referencia técnica
 
