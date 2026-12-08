@@ -181,16 +181,16 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 | Objetivo de la actividad | Preparar diez patrones químicos de turbidez de McFarland según la tabla de P15. |
 | Código del lote docente | [Escribe aquí] |
 | Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | [Escribe aquí] |
-| Cloruro de bario dihidratado: identidad y lote | [Escribe aquí] |
+| Cloruro de bario dihidratado: identidad y lote | Cloruro de bario dihidratado al 1,175% (p/v). |
 | Fecha de preparación | 2/12/2026 |
-| Profesorado responsable de autorizar la preparación | [Escribe aquí] |
+| Profesorado responsable de autorizar la preparación | Profesor responsable de la práctica:Antonio José Paredes De la Sal |
 | Material biológico utilizado | No se utiliza en esta práctica. |
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 
 > Nombra un riesgo químico de los reactivos y la medida de control indicada por el profesorado en las FDS y la evaluación de riesgos.
 
-[Escribe aquí]
+El ácido sulfúrico puede provocar quemaduras en la piel y lesiones en los ojos. Para evitar accidentes, se deben utilizar los EPI indicados, trabajar bajo supervisión y evitar salpicaduras. Además, el cloruro de bario es tóxico y debe manipularse siguiendo las indicaciones de seguridad.
 
 ---
 
@@ -202,13 +202,13 @@ Enumera los recursos utilizados y los residuos previstos. Escribe «No aplica» 
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental |  |
-| Equipos |  |
-| Reactivos/materiales |  |
+| Instrumental | Punta de micropipeta, 2 vasos de precipitado, cucharilla, vidrio de reloj, pera, pipeta graduada, tubos y gradilla. |
+| Equipos | Balanza y micropipeta |
+| Reactivos/materiales | Ácidosulfúrico, agua destilada y cloruro de bario dihidratado |
 
 | Residuo previsto | Tipo |
 |---|---|
-|  |  |
+| Restos de disoluciones de cloruro de bario y ácido sulfúrico | Químicos |
 
 **Residuo químico:** las disoluciones y los tubos con bario se entregan al recipiente o circuito químico indicado por el centro. No se vierten al desagüe.
 
@@ -221,8 +221,8 @@ Registra los datos de la preparación real realizada. Escribe «No aplica» en c
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) |  |
-| Configuración de equipos (si procede) |  |
-| Características del producto o resultado final |  |
+| Configuración de equipos (si procede) | Se utiliza la balanza para pesar el reactivo y la micropipeta para medir los volúmenes.  |
+| Características del producto o resultado final | Se obtiene una serie de diez patrones químicos con diferentes niveles de turbidez, ordenados desde 0,5 hasta 9. |
 
 ## 10. Evidencias visuales
 
@@ -236,8 +236,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 ![Reactivos cerrados y puesto preparado](../assets/P15/reactivos_y_puesto_preparado_01.jpg)
 
-- Pie de foto técnico: [Describe los reactivos identificados y el material dispuesto, sin mostrar manipulación no autorizada]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Se observa el material necesario para realizar la práctica y los reactivos utilizados, correctamente identificados y dispuestos en la zona de trabajo.
+- Autoría y procedencia: Propia, autorizada
 
 ### Imagen 2 — Preparación de la disolución de ácido sulfúrico
 
@@ -245,8 +245,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 ![Preparación supervisada de la disolución de ácido sulfúrico](../assets/P15/disolucion_acido_sulfurico_02.jpg)
 
-- Pie de foto técnico: [Describe la etapa realizada y la supervisión recibida]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Se observa la preparación de la disolución de ácido sulfúrico realizada bajo la supervisión del profesorado y siguiendo las medidas de seguridad.
+- Autoría y procedencia: Propia, autorizada
 
 ### Imagen 3 — Preparación de la disolución de cloruro de bario
 
@@ -254,8 +254,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 ![Preparación de la disolución de cloruro de bario dihidratado](../assets/P15/disolucion_cloruro_bario_03.jpg)
 
-- Pie de foto técnico: [Describe la preparación realizada y el material utilizado]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Se observa el material utilizado para preparar la disolución de cloruro de bario dihidratado.
+- Autoría y procedencia: Propia, autorizada
 
 ### Imagen 4 — Distribución de las disoluciones en los tubos
 
@@ -263,8 +263,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 ![Distribución de volúmenes en los diez tubos](../assets/P15/distribucion_en_tubos_04.jpg)
 
-- Pie de foto técnico: [Describe la fase y los niveles preparados]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Se observa la distribución de las diferentes cantidades de disoluciones en los diez tubos de ensayo identificados.
+- Autoría y procedencia: Propia, autorizada
 
 ### Imagen 5 — Serie final de patrones
 
@@ -272,8 +272,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 ![Serie final de diez patrones de turbidez](../assets/P15/serie_final_patrones_mcfarland_05.jpg)
 
-- Pie de foto técnico: [Describe el orden, la identificación y el gradiente observado]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Se observa la serie de diez tubos de McFarland ordenados según su nivel, mostrando diferentes grados de turbidez.
+- Autoría y procedencia: Propia, autorizada
 
 ---
 
@@ -283,7 +283,7 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| No se registraron incidencias | No se identificaron riesgos adicionales | Se siguieron las indicaciones del profesorado. | No aplica | No se observaron desviaciones que afectaran al resultado. |
 
 ---
 
@@ -298,7 +298,10 @@ Redacta una interpretación breve y fundamentada:
 3. Explica qué limitaciones tiene describir visualmente la turbidez y por qué no equivale a una concentración bacteriana.
 4. Señala cualquier desviación o incidencia que impida considerar completa la preparación.
 
-[Escribe aquí]
+Al preparar la escala de McFarland se obtienen diez niveles diferentes de turbidez, ordenados desde el nivel 0,5 hasta el 9.
+Cada tubo contiene diferentes cantidades de cloruro de bario y ácido sulfúrico, por lo que se producen distintos grados de turbidez.
+Las etiquetas permiten identificar cada tubo y relacionarlo con su nivel correspondiente. Sin embargo, la observación visual tiene limitaciones, ya que depende de la iluminación y de la percepción de cada persona.
+Esta escala no indica la cantidad exacta de bacterias ni permite conocer si los microorganismos están vivos, porque en esta práctica no se utilizan bacterias, sino una reacción química que produce un precipitado de sulfato de bario.
 
 > **Recordatorio.** En esta práctica no se preparó un inóculo. La serie obtenida no confirma pureza, viabilidad ni número de microorganismos y no debe describirse como una medición bacteriana.
 
@@ -310,7 +313,9 @@ Redacta una interpretación breve y fundamentada:
 
 > Valora razonadamente si la preparación y el gradiente obtenido cumplen el objetivo de elaborar la escala. Apoya tu conclusión en cómo se siguió el procedimiento y en el resultado observado; no repitas cálculos, volúmenes ni registros ya anotados.
 
-[Escribe aquí]
+La práctica permite conocer cómo se prepara una escala de turbidez McFarland mediante la mezcla de cloruro de bario y ácido sulfúrico.
+Es importante respetar las cantidades, identificar correctamente los tubos y seguir las medidas de seguridad para conseguir una escala ordenada y fiable.
+La escala obtenida sirve como referencia visual para comparar turbideces, aunque no representa directamente una concentración bacteriana.
 
 ---
 
@@ -320,19 +325,19 @@ Redacta una interpretación breve y fundamentada:
 
 1. **Procedimiento.** ¿Cómo se prepara la serie de patrones de esta práctica y en qué se diferencia de una dilución seriada usada en una técnica de recuento?
 
-   [Respuesta]
+   La serie se prepara mezclando diferentes cantidades de cloruro de bario y ácido sulfúrico en diez tubos. Se diferencia de una dilución seriada porque aquí se obtiene turbidez mediante una reacción química y no se realizan diluciones de una muestra con microorganismos para calcular su cantidad.
 
 2. **Interpretación.** ¿Qué información aporta el gradiente de turbidez y qué información no aporta sobre microorganismos?
 
-   [Respuesta]
+   El gradiente de turbidez permite comparar visualmente diferentes niveles de turbidez. No permite conocer la cantidad de bacterias, su viabilidad ni su crecimiento, porque no se utilizan microorganismos en esta práctica.
 
 3. **Conclusiones.** ¿Por qué es importante que la lista de materiales, las etiquetas y la tabla coincidan en el número de tubos? Explica cómo comprobaste esa correspondencia antes de preparar la serie.
 
-   [Respuesta]
+   Es importante que todo coincida para evitar errores y confusiones durante la preparación. Se debe comprobar que hay diez tubos, que están correctamente identificados y que cada uno corresponde al nivel indicado en la tabla.
 
 4. **Aprendizaje y transferencia.** Al preparar la disolución de ácido sulfúrico, ¿por qué se añade lentamente el ácido al agua y qué EPI y medidas de control ayudan a prevenir salpicaduras y exposición?
 
-   [Respuesta]
+   El ácido se añade lentamente al agua porque la mezcla libera calor y puede producir salpicaduras. Para evitar accidentes se utilizan los EPI indicados, como bata, guantes y gafas de protección, y se trabaja bajo la supervisión del profesorado siguiendo las FDS.
 
 ---
 
@@ -344,14 +349,14 @@ Redacta una interpretación breve y fundamentada:
 | --- | --- |
 | Código de práctica | P15 |
 | Fecha de entrega | [dd/mm/aaaa] |
-| Enlace o ubicación de las evidencias | [Escribe aquí] |
-| Procedimiento aplicado | Procedimiento específico de P15 |
+| Enlace o ubicación de las evidencias | Fotografías de la práctica, si están disponibles y autorizadas. |
+| Procedimiento aplicado | Procedimiento específico de P15:preparación de la escala de turbidez McFarland.|
 | Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
 | Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
-| Cálculos y fecha de preparación | [Escribe aquí] |
-| Código del lote y niveles preparados | [Escribe aquí] |
-| Incidencias y decisión sobre el producto | [Escribe aquí] |
-| Ruta química de residuos indicada por el centro | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Cálculos y fecha de preparación | Cálculos de las disoluciones y fecha: 02/12/2026.|
+| Código del lote y niveles preparados | Diez niveles: 0,5 y del 1 al 9. |
+| Incidencias y decisión sobre el producto | No se registraron incidencias |
+| Ruta química de residuos indicada por el centro | Recogida en el recipiente o circuito de residuos químicos autorizado por el centro. |
+| Autoevaluación | Logrado |
 
 ---
