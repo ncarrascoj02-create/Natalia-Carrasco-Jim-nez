@@ -111,7 +111,7 @@ Antes de realizar o revisar la actividad, responde:
 
 > ¿Qué diferencias esperas entre los tres patrones de siembra y qué información adicional necesitarías para interpretar los crecimientos con seguridad?
 
-[Escribe aquí. Relaciona la predicción con las tres trayectorias de siembra.]
+Espero que en el tubo A el crecimiento aparezca sobre la superficie del agar inclinado, siguiendo la estría en zigzag. En el tubo B espero observar crecimiento a lo largo de la línea de picadura en profundidad. En el tubo C espero encontrar crecimiento tanto en la zona profunda como en la superficie inclinada.
 
 ---
 
