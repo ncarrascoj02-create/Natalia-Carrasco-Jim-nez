@@ -195,7 +195,7 @@ En los tres procedimientos, mantén la manipulación aséptica y la apertura/cie
 
 > Indica la medida de seguridad que consideras más importante para esta actividad y explica brevemente por qué.
 
-[Escribe aquí]
+La medida de seguridad más importante es mantener una correcta técnica aséptica durante toda la práctica para evitar la contaminación de los cultivos y del material. También es importante utilizar bata y guantes y desechar los residuos en los contenedores correspondientes.
 
 ---
 
