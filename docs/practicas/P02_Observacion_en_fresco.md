@@ -189,28 +189,28 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 (../assets/P02/01_preparacion_sin_concentracion.jpg`
 - **Texto alternativo:** Preparación húmeda directa de la muestra de agua estancada sobre el portaobjetos.
 - **Pie de foto:** Se depositó una gota de agua de charca estancada sobre un portaobjetos y encima el cubreobjetos,evitando la formación de burbujas de aire.Origen de la muestra en lugar de afirmar que estaba autorizada.
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Imagen del alumnado:** En la imagen, podemos observar un portaobjetos con una gota de agua estancada, recogida de la charca, sobre la que se ha colocado un cubreobjetos para preparar la muestra y observarla posteriormente al microscopio óptico.
 
 ### Imagen 2 — Campo microscópico de la preparación sin concentración
 
 ![Campo microscópico de la preparación sin concentración](../assets/P02/02_campo_sin_concentracion.jpg)../assets/P02/02_campo_sin_concentracion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación directa con un hallazgo señalado.
 - **Pie de foto:**Se observo una estructura de color amarilento,alargada e irregular.También se aprecian partículas en su interior.Utilizamos los aumentos de 10x y 40x=400 aumentos. 
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Imagen del alumnado:** En la imagen, podemos observar un campo microscópico de la muestra de agua estancada, recogida de la charca, en el que se aprecian los elementos presentes en el agua, tras su observación con el microscopio óptico.
 
 ### Imagen 3 — Centrifugación de la muestra
 
 ![Centrifugaión de la muestra](../assets/P02/03_centrifugacion.jpg)../assets/P02/03_centrifugacion.jpg`
 - **Texto alternativo:** Tubos cerrados y equilibrados en la centrífuga durante la preparación concentrada autorizada.
 - **Pie de foto:** Utilice un microscopio óptico para observar la muestra de agua de charca en fresco.Se realizaron observaciones antes y despues de la centrifugación.Los parámetros de observación,como el aumento y la centrifugación,fueron establecidos por la práctica.
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Imagen del alumnado:** En la imagen, podemos observar las muestras de agua estancada, introducidas en tubos aptos para centrifugación, colocados y equilibrados correctamente en la centrífuga para realizar el proceso de centrifugación.
 
 ### Imagen 4 — Campo microscópico de la preparación concentrada
 
 ![Campo microscópico de la preparación concentrada](../assets/P02/04_campo_concentrado.jpg)../assets/P02/04_campo_concentrado.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación obtenida tras centrifugación con un hallazgo señalado.
 - **Pie de foto:** Se observo una estructura de color amarilento,alargada e irregular.También se aprecian partículas en su interior.Utilizamos los aumentos de 10x y 40x=400 aumentos. 
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Imagen del alumnado:** En la imagen, podemos observar un campo microscópico de la muestra de agua estancada, después de haber sido centrifugada, lo que permite observar los elementos presentes en el sedimento obtenido mediante el microscopio óptico.
 
 ### Imagen 5 — Limpieza del puesto y eliminación de residuos
 
@@ -218,7 +218,7 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 (../assets/P02/05_limpieza_y_residuos.jpg`
 - **Texto alternativo:** Puesto de trabajo limpio y residuos de la práctica separados según la ruta del centro.
 - **Pie de foto:**Desinfección del medio trabajo y eliminación de los residuos.El portaobejtos y cubreobjetos al contenedor de objetos cortantes y punzantes.Papel de filtro y absorvente junto con la pipeta pasteur al contenedor asimilable a urbano.
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Imagen del alumnado:** En la imagen, podemos observar el portaobjetos utilizado durante la práctica. Aunque aparece junto al contenedor de objetos cortantes y punzantes, en nuestro caso, no se desechó, sino que se lavó correctamente para poder reutilizarlo.
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
