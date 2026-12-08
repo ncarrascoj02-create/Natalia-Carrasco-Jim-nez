@@ -237,10 +237,10 @@ Origen del resultado: ejecución propia de la práctica, mediante tinción de un
 
 - **Archivo previsto:** `../assets/P03/03_campo_tenido_sin_centrifugacion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.![Campo microscópico de la preparación teñida sin centrifugación](../assets/P03/campo_microscópico_teñido_sin_centrifugación_03.jpg)
-- **Pie de foto:** [Describe el campo y registra el aumento utilizado.]
-- **Rasgo observado y limitación:** [Completa; evita identificar organismos sin evidencia suficiente]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** - Campo microscópico de la muestra de agua estancada teñida con azul de metileno, observado mediante microscopio óptico a un aumento de 4x, 10x y 40x.
+- **Rasgo observado y limitación:** Se observan estructuras teñidas que presentan diferentes formas y tamaños. No es posible confirmar la identificación de microorganismos concretos únicamente por su morfología.
+- **Autoría:** Propia 
+- **Imagen del alumnado:** Añadir la fotografía del campo microscópico observado durante la práctica.
 
 ### Imagen 4 — Proceso de centrifugación
 
