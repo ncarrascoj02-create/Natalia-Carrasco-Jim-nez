@@ -100,10 +100,10 @@ La tinción de Gram comprende colorante primario, mordiente, decoloración, cont
 - **Fecha real de realización:** 25/11/2026
 - **Grupo:** 2º de Laboratorio Clínico y Biomédico
 - **Pareja de trabajo, si procede:** En pareja, con Cristina Llamazares Santiago
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real con colonia autorizada / alternativa docente; describe cuál]
-- **Código de cepa y colonia asignada:** [Registra el código docente, medio/origen conocido y fecha de lectura; no inventes datos]
-- **Kit de Gram utilizado:** [Fabricante o referencia, lote y caducidad disponibles]
+- **Rol o tarea principal que realizaste:** Participé en la preparación del material, la realización de la práctica y la observación de la preparación, colaborando con mi compañera.
+- **Modalidad realmente realizada:** Ejecución real con colonia didáctica autorizada, si fue la modalidad realizada.
+- **Código de cepa y colonia asignada:** No consta el código de la cepa ni de la colonia asignada.
+- **Kit de Gram utilizado:** Kit de tinción de Gram. No se dispone de los datos del fabricante, lote ni fecha de caducidad.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
