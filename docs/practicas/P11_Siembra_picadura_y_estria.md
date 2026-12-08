@@ -90,11 +90,11 @@ Completa antes de empezar:
 
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| La sesión se realiza de forma real y supervisada | [ ] | [Escribe aquí] |
-| Dispongo de los EPI requeridos y del puesto preparado | [ ] | [Escribe aquí] |
-| He identificado los tres tubos, sus medios y códigos de trazabilidad | [ ] | [Escribe aquí] |
-| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | [ ] | [Escribe aquí] |
-| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | [ ] | [Escribe aquí] |
+| La sesión se realiza de forma real y supervisada | Sí | Práctica realizada en el laboratorio docente bajo supervisión del profesor |
+| Dispongo de los EPI requeridos y del puesto preparado | Sí | Se utilizaron los EPI indicados y se preparó el puesto de trabajo |
+| He identificado los tres tubos, sus medios y códigos de trazabilidad | Sí | Se identificaron los tubos A, B y C según sus medios y etiquetas |
+| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | Sí | Se comprobó el cultivo de Bacillus y la identificación de los tubos |
+| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | Sí | Se siguieron las indicaciones del procedimiento |
 
 ---
 
