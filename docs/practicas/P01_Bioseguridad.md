@@ -271,7 +271,11 @@ Las próximas prácticas de microbiología, tendré como hábito comprobar siemp
 | UD / RA / CE | UD1 / RA01 / CE01.a–CE01.i` |
 | Agrupamiento | individual |
 | Materiales o lotes relevantes | No aplicaba |
-| Controles |  9. Controles y resultados |
+| Controles |  Zona y señalización: Resultado parcialmente válido, ya que no hay señalización en el laboratorio.
+Identificación de la muestra: Válido, porque contiene todos los datos necesarios.
+Descontaminación del derrame: Válido, se utilizó papel absorbente y desinfectante.
+Gestión de residuos: Válido, el papel utilizado se depositó en el contenedor correspondiente.
+Registro final: Válido, se registraron los datos de la muestra. |
 | Resultado |   Mis evidencias demuestran que sé actuar de forma segura y organizada en el laboratorio,puedo recibir y aceptar de manera correcta una muestra,comprobar que cumple todo lo necesario,actuar ante un derrame,gestionar los residuos y documentar el procedimiento |
 | Interpretación |    Primero observamos la zona de trabajo y la analizamos, observamos  que no había una zona de recepción de muestras y por lo tanto no estaba señalizada.
 Después se realizó la recepción de la muestra de agua estancada, comprobando su identificación y el estado antes de manipularla.
