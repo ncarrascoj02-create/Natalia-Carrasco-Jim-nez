@@ -195,7 +195,7 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 ![Campo microscópico de la preparación sin concentración](../assets/P02/02_campo_sin_concentracion.jpg)../assets/P02/02_campo_sin_concentracion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación directa con un hallazgo señalado.
-- **Pie de foto:**Se observo una estructura de color amarilento,alargada e irregular.También se aprecian partículas en su interior.Utilizamos los aumentos de 10x y 40x=400 aumentos. 
+- **Pie de foto:** Se observo una estructura de color amarilento,alargada e irregular.También se aprecian partículas en su interior.Utilizamos los aumentos de 10x y 40x=400 aumentos. 
 - **Imagen del alumnado:** En la imagen, podemos observar un campo microscópico de la muestra de agua estancada, recogida de la charca, en el que se aprecian los elementos presentes en el agua, tras su observación con el microscopio óptico.
 
 ### Imagen 3 — Centrifugación de la muestra
