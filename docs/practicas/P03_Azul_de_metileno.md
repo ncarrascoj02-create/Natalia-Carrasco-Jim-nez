@@ -246,11 +246,11 @@ Origen del resultado: ejecución propia de la práctica, mediante tinción de un
 
 - **Archivo previsto:** `../assets/P03/04_proceso_centrifugacion.jpg`
 - **Texto alternativo:** Tubo y centrífuga durante la preparación concentrada.![Proceso de centrifugación](../assets/P03/tubo_y_centrifugacion_durante_la_preparacion_concentrada_04.jpg)
-- **Pie de foto:** [Indica el equipo y los parámetros validados por el centro; fotografía solo si está permitido y sin datos identificativos.]
-- **Control de seguridad o calidad visible:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó centrifugación.]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** Tubos con la muestra de agua estancada colocados y equilibrados en la centrífuga para realizar el proceso de centrifugación, siguiendo los parámetros establecidos por el centro.
+- **Control de seguridad o calidad visible:** Se comprueba que los tubos estén correctamente colocados y equilibrados para evitar vibraciones y garantizar una centrifugación segura.
+- **Autoría:** Propia 
+- **Modalidad no realizada:** No aplica, ya que sí se realizó la centrifugación de la muestra.
+- **Imagen del alumnado:** Añadir la fotografía de los tubos equilibrados en la centrífuga durante la práctica.
 
 ### Imagen 5 — Campo microscópico teñido con centrifugación
 
