@@ -188,8 +188,8 @@ En los tres procedimientos, mantén la manipulación aséptica y la apertura/cie
 | Técnica asignada al tubo C | Picadura seguida de estría |
 | Cultivo previo y colonia asignada | [Código autorizado comunicado por el docente] |
 | Medio y disposición de cada tubo | A: medio sólido inclinado; B: medio sólido recto; C: medio sólido inclinado |
-| Controles o comparación docente | [Indica control previsto o «No aplica»] |
-| Límite de lectura indicado para la sesión | [Escribe aquí] |
+| Controles o comparación docente | No aplica |
+| Límite de lectura indicado para la sesión | Según las indicaciones del profesor |
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 
@@ -207,13 +207,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Incluye la colonia asignada y tres tubos con medio sólido: A y C inclinados; B recto.] |
+| Instrumental | Asa de siembra, hilo recto de siembra, gradilla y tubos de ensayo |
+| Equipos | Mechero Bunsen |
+| Reactivos/materiales | Colonia bacteriana asignada. Tubo A con agar inclinado. Tubo B con agar recto. Tubo C con Agar inclinado. Material estéril para la siembra. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Papel de limpieza | Urbanos o asimilables a los urbanos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -223,9 +223,9 @@ Registra los datos observados en la ejecución real de los tubos A, B y C. Escri
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe A: estría superficial; B: crecimiento en la trayectoria recta; C: picadura y superficie estriada por separado. Indica controles y limitaciones.] |
+| Cálculos (si procede) | No aplica, porque no se realizaron cálculos. |
+| Configuración de equipos (si procede) | Mechero Bunsen |
+| Características del producto o resultado final | Se realizaron tres tipos de siembra. En el tubo A se hizo una estría en zigzag sobre el agar inclinado. En el tubo B se realizó una picadura recta en el centro del agar. En el tubo C se combinó una picadura en profundidad con una estría en la superficie inclinada. El crecimiento se valorará después de la incubación. |
 
 ## 10. Evidencias visuales
 
@@ -239,8 +239,8 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Cultivo o colonia asignada para la siembra](../assets/P11/cultivo_o_colonia_asignada_01.jpg)
 
-**Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Se observa el cultivo bacteriano asignado por el profesor, del que se seleccionó una colonia para realizar las tres técnicas de siembra.
+**Autoría y procedencia:** Propia
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
@@ -248,8 +248,8 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Siembra en estría sobre la superficie inclinada del tubo A](../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg)
 
-**Pie de foto técnico:** [Describe la trayectoria realizada sobre la superficie.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Se observa la realización de una estría en zigzag sobre la superficie del agar inclinado, siguiendo una trayectoria ascendente.
+**Autoría y procedencia:** Propia 
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
 
@@ -257,8 +257,8 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Siembra por picadura en el medio sólido recto del tubo B](../assets/P11/picadura_en_tubo_recto_b_03.jpg)
 
-**Pie de foto técnico:** [Describe la trayectoria de entrada y retirada del hilo.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Se observa la siembra por picadura, introduciendo el hilo recto por el centro del agar y retirándolo por el mismo recorrido.
+**Autoría y procedencia:** Propia 
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
 
@@ -266,8 +266,8 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Siembra combinada por picadura y estría en el tubo C](../assets/P11/picadura_y_estria_tubo_c_04.jpg)
 
-**Pie de foto técnico:** [Describe por separado la picadura y la estría superficial.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Se observa la técnica combinada, realizando primero una picadura en profundidad y después una estría en zigzag sobre la superficie inclinada.
+**Autoría y procedencia:** Propia 
 
 ### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
 
@@ -275,7 +275,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Resultado tras incubación de la siembra en estría del tubo A](../assets/P11/resultado_estria_tubo_a_tras_incubacion_05.jpg)
 
-**Pie de foto técnico:** [Describe el crecimiento observado en la superficie inclinada o indica que no se observa.]<br>
+**Pie de foto técnico:** Se observa el resultado de la siembra en estría sobre el agar inclinado después de la incubación. El crecimiento se describe según lo observado.
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
@@ -283,7 +283,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Resultado tras incubación de la siembra por picadura del tubo B](../assets/P11/resultado_picadura_tubo_b_tras_incubacion_06.jpg)
 
-**Pie de foto técnico:** [Describe el crecimiento observado en la trayectoria de picadura o indica que no se observa.]<br>
+**Pie de foto técnico:** Se observa el resultado de la siembra por picadura en el agar recto después de la incubación. Se valora el crecimiento a lo largo de la trayectoria.
 
 ### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
 
@@ -291,7 +291,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Resultado tras incubación de la siembra combinada por picadura y estría del tubo C](../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg)
 
-**Pie de foto técnico:** [Describe por separado el crecimiento en profundidad y en la superficie inclinada, o indica que no se observa.]<br>
+**Pie de foto técnico:** Se observa el resultado de la siembra combinada. Se diferencia el crecimiento en profundidad del crecimiento en la superficie inclinada.
 
 ---
 
@@ -301,7 +301,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| No se registraron incidencias | No se identificaron riesgos adicionales. |Se siguieron las indicaciones del profesor y el procedimiento establecido.  | No aplica |No se observaron desviaciones que afectaran a la ejecución.  |
 
 ---
 
@@ -315,7 +315,9 @@ Redacta una interpretación breve y fundamentada:
 2. Indica qué controles, datos del medio y condiciones de lectura respaldan la descripción, o qué información falta.
 3. Explica qué conclusión no es posible extraer a partir de estas siembras por sí solas.
 
-[Escribe aquí]
+Se realizaron tres técnicas de siembra utilizando la misma colonia bacteriana. En el tubo A se utilizó la técnica de estría sobre la superficie inclinada. En el tubo B se realizó una picadura recta en profundidad. En el tubo C se combinaron ambas técnicas.
+Estas técnicas permiten observar diferentes patrones de crecimiento, tanto en la superficie como en profundidad. Para interpretar correctamente los resultados es necesario esperar a la incubación y observar los tubos.
+No se puede identificar la bacteria ni conocer su metabolismo o movilidad únicamente mediante estas siembras. Para ello serían necesarias pruebas específicas y sus correspondientes controles.
 
 > **Recordatorio.** No atribuyas movilidad, metabolismo, identificación ni significado clínico a una observación si no dispones del medio y los controles específicos que lo sustenten.
 
@@ -327,7 +329,9 @@ Redacta una interpretación breve y fundamentada:
 
 > Valora razonadamente si las tres técnicas y sus resultados permiten cumplir el objetivo. Relaciona la valoración con los registros de A, B y C y con el procedimiento seguido; indica una limitación relevante sin repetir datos ya registrados.
 
-[Escribe aquí]
+La práctica permitió trabajar y diferenciar tres técnicas de siembra: estría en superficie inclinada, picadura en tubo recto y picadura seguida de estría.
+Se aprendió a utilizar correctamente el asa y el hilo de siembra, respetando las trayectorias correspondientes y manteniendo las condiciones de asepsia.
+Como limitación, los resultados no permiten identificar la bacteria ni determinar sus características metabólicas sin realizar otras pruebas complementarias.
 
 ---
 
@@ -337,19 +341,19 @@ Redacta una interpretación breve y fundamentada:
 
 **1. Procedimiento — Integridad de la trayectoria.** Durante la picadura en el tubo B y la zona profunda del tubo C, ¿por qué se debe retirar el hilo exactamente por el mismo canal de entrada, sin perforar el vidrio del fondo ni realizar movimientos laterales?
 
-   [Respuesta]
+   Es importante retirar el hilo por el mismo canal por el que se introdujo para mantener una picadura recta y evitar dañar el agar. También se evita perforar el fondo del tubo o tocar el vidrio, ya que podría alterar el resultado.
 
 **2. Interpretación.** Dado que los tubos A, B y C proceden de una misma colonia asignada, ¿cómo deberías interpretar una discrepancia evidente entre ellos (por ejemplo, ausencia total de crecimiento en la estría del tubo A frente a crecimiento abundante en la superficie inclinada del tubo C)?
 
-   [Respuesta]
+   Aunque los tres tubos proceden de la misma colonia, pueden presentar diferencias si alguna siembra se realizó incorrectamente o se produjo contaminación. Por ejemplo, si el tubo A no presenta crecimiento y el C sí, habría que revisar cómo se realizó cada técnica antes de sacar conclusiones.
 
 **3. Conclusiones — Evaluación de la destreza motriz y el control del instrumental.** A partir de tu desempeño real al manipular el asa y el hilo recto en los tres tubos, ¿qué evidencia física en el agar (ausencia de desgarros, canal único centrado y profundidad controlada sin tocar el fondo) te permite concluir que has dominado las tres trayectorias mecánicas de inoculación?
 
-   [Respuesta]
+   Para saber si he realizado correctamente las técnicas, debo comprobar que el agar no presenta desgarros, que la picadura es recta y centrada y que no he llegado hasta el fondo del tubo. Estas características indican un buen control del material.
 
 **4. Aprendizaje y transferencia — Aplicación a medios bioquímicos diferenciales.** La técnica combinada de picadura y estría (tubo C) es la base de medios como el agar TSI o KIA. ¿Cómo te ayudará el dominio de esta doble trayectoria a evitar falsos positivos o lecturas erróneas cuando evalúes fermentaciones o producción de gases en el futuro?
 
-   [Respuesta]
+   Aprender a realizar correctamente la picadura y la estría me ayudará en el futuro a utilizar medios como TSI o KIA. Es importante respetar cada zona del medio para poder interpretar correctamente los cambios de color y la posible producción de gas, evitando resultados erróneos.
 
 ---
 
@@ -360,13 +364,13 @@ Redacta una interpretación breve y fundamentada:
 | Elemento | Registro |
 | --- | --- |
 | Código de práctica | P11 |
-| Fecha de entrega | [dd/mm/aaaa] |
-| Enlace o ubicación de las evidencias | [Escribe aquí] |
+| Fecha de entrega | 9/12/2026 |
+| Enlace o ubicación de las evidencias | Fotografías de la práctica incluidas en el cuaderno. |
 | Modalidad declarada | Ejecución real supervisada |
-| Procedimiento técnico consultado | [PNT-010. Manipulación aséptica en bacteriología, v1.2](#pnt-010) |
-| Control o referencia utilizada | [Escribe aquí] |
-| Ruta de residuos o cierre de actividad | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Procedimiento técnico consultado | PNT-010. Manipulación aséptica en bacteriología, v1.2](#pnt-010) |
+| Control o referencia utilizada | Procedimiento PNT-010 e indicaciones del procedimiento |
+| Ruta de residuos o cierre de actividad | Los residuos se depositaron en los contenedores correspondientes siguiendo las indicaciones |
+| Autoevaluación | Logrado |
 
 ---
 
