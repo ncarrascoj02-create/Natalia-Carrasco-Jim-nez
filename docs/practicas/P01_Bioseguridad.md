@@ -187,8 +187,8 @@ Mis evidencias demuestran que sé actuar de forma segura y organizada en el labo
 ![Recepción correcta de la muestra](../assets/P01/recepcion_correcta_de_la_muestra_02.jpg)
 
 - **Pie de foto:** Observamos que el envase esta correcto y contiene la documentación necesaria.
-- **Comprobación técnica asociada:No hay zona de recepción de la muestra. 
-- **Momento del procedimiento:Recibimos la muestra en una bandeja con papel de filtro.
+- **Comprobación técnica asociada:** No hay zona de recepción de la muestra. 
+- **Momento del procedimiento:** Recibimos la muestra en una bandeja con papel de filtro.
 
 ### Imagen 3 — Workflow o ciclo habitual de una muestra
 
@@ -202,7 +202,7 @@ Mis evidencias demuestran que sé actuar de forma segura y organizada en el labo
   6.Gestión de residuos:los materiales utilizados para limpiar el derrame se depositan en el contenedor correspondiente.
   7.Documentación:se registra lo ocurrido y las medidas tomadas.
 - **Origen y autorización:** Esquema propio 
-- **Relación con el procedimiento: 1.Recepción; 2.Registro; 3.Procesamiento; 4.Derrame; 5.Gestión del derrame; 6.Gestión de residuos; 7.Documentación 
+- **Relación con el procedimiento:** 1.Recepción; 2.Registro; 3.Procesamiento; 4.Derrame; 5.Gestión del derrame; 6.Gestión de residuos; 7.Documentación 
 
 ### Imagen 4 — Simulación del derrame y respuesta inicial
 
@@ -210,7 +210,7 @@ Mis evidencias demuestran que sé actuar de forma segura y organizada en el labo
 
 - **Pie de foto:** Se observa el absorbente que he utilizado para recoger el derrame.
 - **Medida crítica demostrada:** en esta práctica, yo no observo ya que el agua es inocua y hemos puesto la bandeja para que el agua se quede ahí.
-- **Momento del procedimiento:Hemos colocado una bandeja y en ella, papel de filtro y hemos simulado el derrame con la muestra de agua estancada.
+- **Momento del procedimiento:** Hemos colocado una bandeja y en ella, papel de filtro y hemos simulado el derrame con la muestra de agua estancada.
 
 ### Imagen 5 — Procesamiento y eliminación correcta de la muestra
 
@@ -218,7 +218,7 @@ Mis evidencias demuestran que sé actuar de forma segura y organizada en el labo
 
 - **Pie de foto:** los residuos generados son el papel de filtro y el papel absorbente, estos residuos no requieren una eliminación especial se depositan en el contenedor asimilables urbano.
 - **Ruta autorizada:** Recepción de la muestra, manipulación en la zona de trabajo, simulación del derrame, recogida del derrame y los materiales utilizados y eliminación del contenedor correspondiente.
-- **Relación con la trazabilidad:Registro de recepción de la muestra y de la actuación realizada ante el derrame y su posterior eliminación.
+- **Relación con la trazabilidad:** Registro de recepción de la muestra y de la actuación realizada ante el derrame y su posterior eliminación.
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
