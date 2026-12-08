@@ -294,7 +294,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 3. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
 
-   [Respuesta del alumnado]
+   Al comparar la muestra de agua estancada observada en fresco en P02 con la preparación teñida directamente en P03, podemos comprobar que cada modalidad aporta información diferente. La observación en fresco permite visualizar el aspecto general de la muestra sin añadir colorantes, mientras que la tinción con azul de metileno mejora el contraste y facilita la observación de algunas estructuras. Por ello, la preparación teñida permitió describir mejor los rasgos morfológicos observados. La centrifugación, si se realizó, permitió concentrar parte del material presente en la muestra, aunque también limitó la observación de su distribución original. En ningún caso se puede confirmar la identificación de los microorganismos únicamente por su aspecto.
 
 4. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
 
