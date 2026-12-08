@@ -114,8 +114,8 @@ Enumera los materiales y equipos previstos para teñir colonias autorizadas. Inc
 | Elemento | Listado del alumnado |
 |---|---|
 | Instrumental | Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador y cubeta de recogida. |
-| Equipos | Microscopio y objetivo; mechero Bunsen |
-| Reactivos/materiales | Colonia didáctica, suero fisiológico estéril, agua destilada, kit y reactivos concretos(cristal violeta, kilogramos,decolorante y safranina), EPI, recipiente de residuos. |
+| Equipos | Microscopio y  mechero Bunsen |
+| Reactivos/materiales | Colonia didáctica, suero fisiológico estéril, agua destilada, kit y reactivos concretos(cristal violeta, Lugol, decolorante y safranina), EPI, recipiente de residuos. |
 
 | Residuo previsto | Tipo |
 |---|---|
