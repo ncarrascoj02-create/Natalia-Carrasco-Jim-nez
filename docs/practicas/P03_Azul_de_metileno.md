@@ -228,10 +228,10 @@ Origen del resultado: ejecución propia de la práctica, mediante tinción de un
 
 - **Archivo previsto:** `../assets/P03/02_proceso_tincion.jpg`
 - **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.![Aplicación del azul de metileno a la muestra en el portabjetos](../assets/P03/aplicacion_del_azul_de_metileno_a_la_muestra_en_el_portaobjetos_02.jpg)
-- **Pie de foto:** [Describe la aplicación del colorante y la preparación del portaobjetos.]
-- **Medida de seguridad o calidad que demuestra:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** - Portaobjetos con la muestra de agua estancada teñida con azul de metileno y cubierta con un cubreobjetos, preparada para su observación al microscopio.
+- **Medida de seguridad o calidad que demuestra:** Correcta preparación de la muestra, con el cubreobjetos colocado para facilitar la observación microscópica y evitar derrames.
+- **Autoría:** Propia
+- **Imagen del alumnado:** Añadir la fotografía del portaobjetos con la muestra teñida y el cubreobjetos.
 
 ### Imagen 3 — Campo microscópico teñido sin centrifugación
 
