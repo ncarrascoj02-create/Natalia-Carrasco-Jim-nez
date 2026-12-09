@@ -64,7 +64,7 @@ Al finalizar, el alumnado deberá ser capaz de:
 
 Completa antes de empezar:
 
-> Mi objetivo técnico en esta práctica es [escribe una acción observable y segura que quieras realizar o comprender].
+> Mi objetivo técnico en esta práctica es aprender a preparar correctamente una escala de turbidez McFarland, identificando los reactivos, midiendo los volúmenes adecuados y comprendiendo cómo se obtienen los diferentes niveles de turbidez.
 
 ---
 
