@@ -348,12 +348,12 @@ La escala obtenida sirve como referencia visual para comparar turbideces, aunque
 | Elemento | Registro |
 | --- | --- |
 | Código de práctica | P15 |
-| Fecha de entrega | [dd/mm/aaaa] |
+| Fecha de entrega | 2/12/2026 |
 | Enlace o ubicación de las evidencias | Cuaderno de prácticas y registro de la preparación realizada en el laboratorio. |
 | Procedimiento aplicado | Procedimiento específico de P15:preparación de la escala de turbidez McFarland.|
-| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
-| Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
-| Cálculos y fecha de preparación | Cálculos de las disoluciones y fecha: 02/12/2026.|
+| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | Solución madre de ácido sulfúrico. Se utilizaron 4,4 mL para preparar 110 mL de disolución. Concentración inicial, lote y FDS. |
+| Cloruro de bario dihidratado: identidad, lote y FDS | Cloruro de bario dihidratado. Lote y FDS. |
+| Cálculos y fecha de preparación | Cálculos de las disoluciones y distribución de volúmenes según la tabla; fecha: 02/12/2026.|
 | Código del lote y niveles preparados | Diez niveles: 0,5 y del 1 al 9. |
 | Incidencias y decisión sobre el producto | No se registraron incidencias |
 | Ruta química de residuos indicada por el centro | Recogida en el recipiente o circuito de residuos químicos autorizado por el centro. |
