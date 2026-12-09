@@ -94,11 +94,11 @@ Completa antes de empezar:
 
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| El profesorado confirmó los reactivos exactos, concentración inicial y cantidad | [ ] | [Escribe aquí] |
-| Se consultaron las FDS de los productos utilizados | [ ] | [Escribe aquí] |
-| Se comunicaron EPI, supervisión y medios de emergencia | [ ] | [Escribe aquí] |
-| Se confirmó la ruta de residuos químicos antes de empezar | [ ] | [Escribe aquí] |
-| Están disponibles diez tubos de 15 mL y el material/equipo requerido | [ ] | [Escribe aquí] |
+| El profesorado confirmó los reactivos exactos, concentración inicial y cantidad | Sí | Se comprobaron los reactivos y las cantidades necesarias para preparar ambas disoluciones. |
+| Se consultaron las FDS de los productos utilizados | Sí | Se utilizaron los productos indicados para la práctica.  |
+| Se comunicaron EPI, supervisión y medios de emergencia | Sí | La práctica se realizó siguiendo las indicaciones del procedimiento y de seguridad del laboratorio. |
+| Se confirmó la ruta de residuos químicos antes de empezar | Sí | Los residuos debían gestionarse siguiendo las indicaciones. |
+| Están disponibles diez tubos de 15 mL y el material/equipo requerido | Sí | Se utilizo tubos, vasos de precipitados, balanza, agua destilada y micropipetas|
 
 ---
 
