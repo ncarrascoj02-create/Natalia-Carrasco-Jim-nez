@@ -35,7 +35,7 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Fecha de preparación | 2/12/2026 |
 | Rol desempeñado | Cálculos, preparación de disoluciones, distribución en tubos y registro |
 | Modalidad | Preparación real en el laboratorio docente |
-| Código del lote docente | No facilitado |
+| Código del lote docente | 0002057167 |
 
 ---
 
