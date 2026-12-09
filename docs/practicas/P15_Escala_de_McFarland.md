@@ -349,7 +349,7 @@ La escala obtenida sirve como referencia visual para comparar turbideces, aunque
 | --- | --- |
 | Código de práctica | P15 |
 | Fecha de entrega | [dd/mm/aaaa] |
-| Enlace o ubicación de las evidencias | Fotografías de la práctica, si están disponibles y autorizadas. |
+| Enlace o ubicación de las evidencias | Cuaderno de prácticas y registro de la preparación realizada en el laboratorio. |
 | Procedimiento aplicado | Procedimiento específico de P15:preparación de la escala de turbidez McFarland.|
 | Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
 | Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
