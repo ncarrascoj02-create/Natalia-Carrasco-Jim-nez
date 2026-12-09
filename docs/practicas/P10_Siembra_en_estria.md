@@ -222,7 +222,7 @@ Destacaría la importancia de no tocar con el asa los bordes de la placa ni otra
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P10` |
-| Fecha de ejecución / lectura | [Completa] |
+| Fecha de ejecución / lectura | 5/11/2026 |
 | UD / RA / CE | `UD3 / RA04 / CE04.a–CE04.e` |
 | Agrupamiento | En pareja, con Cristina Llamazares Santiago |
 | Modalidad y origen del material o evidencia | Ejecución práctica supervisada a partir del cultivo líquido de trabajo P08. |
