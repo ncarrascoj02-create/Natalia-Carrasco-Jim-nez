@@ -220,7 +220,7 @@ Registra los datos de la preparación real realizada. Escribe «No aplica» en c
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) |  |
+| Cálculos (si procede) | Para preparar el ácido sulfúrico se mezclaron 4,4 mL de solución madre con 105,6 mL de agua destilada, obteniendo un volumen total de 110 mL. Para preparar el cloruro de bario dihidratado se pesaron 0,0705 g en la balanza y se disolvieron en 6 mL de agua destilada. Posteriormente, se distribuyeron los volúmenes correspondientes de ambas disoluciones en los diez tubos, siguiendo la tabla de McFarland.|
 | Configuración de equipos (si procede) | Se utiliza la balanza para pesar el reactivo y la micropipeta para medir los volúmenes.  |
 | Características del producto o resultado final | Se obtiene una serie de diez patrones químicos con diferentes niveles de turbidez, ordenados desde 0,5 hasta 9. |
 
