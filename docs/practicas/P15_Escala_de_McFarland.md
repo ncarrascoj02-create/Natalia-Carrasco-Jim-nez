@@ -180,7 +180,7 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 | --- | --- |
 | Objetivo de la actividad | Preparar diez patrones químicos de turbidez de McFarland según la tabla de P15. |
 | Código del lote docente | [Escribe aquí] |
-| Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | [Escribe aquí] |
+| Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | Solución madre de ácido sulfúrico. Se utilizaron 4,4 mL de solución madre y 105,6 mL de agua destilada, obteniendo 110 mL de disolución. Concentración inicial:  |
 | Cloruro de bario dihidratado: identidad y lote | Cloruro de bario dihidratado al 1,175% (p/v). |
 | Fecha de preparación | 2/12/2026 |
 | Profesorado responsable de autorizar la preparación | Profesor responsable de la práctica:Antonio José Paredes De la Sal |
