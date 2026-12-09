@@ -29,8 +29,8 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 
 | Campo | Registro del alumnado |
 | --- | --- |
-| Nombre y apellidos | [Escribe aquí] |
-| Grupo / pareja de trabajo | [Escribe aquí] |
+| Nombre y apellidos | Natalia Carrasco Jiménez |
+| Grupo / pareja de trabajo | 2º de Laboratorio Clínico y Biomédico / En pareja con Cristina Llamazares Santiago |
 | Fecha de realización | [dd/mm/aaaa] |
 | Fecha de preparación | [dd/mm/aaaa] |
 | Rol desempeñado | [Cálculos / preparación de disoluciones / distribución en tubos / registro] |
