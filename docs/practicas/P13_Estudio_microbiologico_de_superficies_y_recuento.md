@@ -148,8 +148,8 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | Se contaron 5 colonias en la placa RODAC. Se dividió el número de colonias entre los  25 cm² de superficie de contacto: 5/25=0,2 UFC/cm² |
-| Configuración de equipos (si procede) | Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación y tiempo de cada lectura] |
-| Características del producto o resultado final | [Para cada placa: superficie y momento de la toma, lectura a las 24 h y, si procede, a las 48 h, aspecto de las colonias, resultado en UFC/placa y UFC/cm², valor de referencia aplicado y si queda por debajo o por encima] |
+| Configuración de equipos (si procede) | Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación:37 grados y tiempo de cada lectura] |
+| Características del producto o resultado final | Se observó crecimiento de 5 colonias en la placa RODAC. Los puntos negros señalados en el esquema corresponden a las colonias contadas. Las demás marcas visibles se consideraron posibles burbujas de aire y no se incluyeron en el recuento. El resultado fue de 5 UFC/placa y 0,2 UFC/cm². |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -159,59 +159,71 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 ![Placas RODAC llenas con superficie convexa](../assets/P13/placas_rodac_superficie_convexa_01.jpg)
 
-- **Pie de foto:** [Qué se observa: placas llenas, superficie convexa del agar e identificación]
-- **Control de calidad que demuestra:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Pie de foto:** Placas RODAC preparadas con el medio de cultivo, mostrando una superficie convexa adecuada para realizar la toma de muestras por contacto.
+- **Control de calidad que demuestra:** Correcta preparación de las placas y formación de una superficie de agar uniforme y sobresaliente.
+- **Autoría y origen:** Propia 
 
 ### Imagen 2 — Toma de muestra por contacto
 
 ![Toma de muestra por contacto sobre la superficie](../assets/P13/toma_por_contacto_02.jpg)
 
-- **Pie de foto:** [Superficie muestreada y momento de la toma]
-- **Decisión técnica asociada:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Pie de foto:** Realización de la toma de muestra mediante el contacto directo de la placa RODAC con la superficie seleccionada.
+- **Decisión técnica asociada:** Se presiona suavemente la placa sobre la superficie, sin deslizarla, para recoger los microorganismos presentes.
+- **Autoría y origen:** Propia 
 
 ### Imagen 3 — Placas cerradas, identificadas y selladas
 
 ![Placas cerradas, identificadas y selladas con Parafilm](../assets/P13/placas_selladas_identificadas_03.jpg)
 
-- **Pie de foto:** [Identificación y sellado de las placas antes de la incubación]
-- **Dato de trazabilidad o seguridad que demuestra:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Pie de foto:** Placas RODAC cerradas e identificadas antes de su incubación.
+- **Dato de trazabilidad o seguridad que demuestra:** Correcta identificación de las placas y prevención de aperturas accidentales durante su manipulación.
+- **Autoría y origen:** Propia 
 
 ### Imagen 4 — Placas en la estufa de cultivo
 
 ![Placas incubándose en la estufa de cultivo](../assets/P13/placas_en_estufa_04.jpg)
 
-- **Pie de foto:** [Colocación de las placas en la estufa y temperatura de incubación]
-- **Control que demuestra:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Pie de foto:** Colocación de las placas RODAC en la estufa de cultivo para favorecer el crecimiento de los microorganismos recogidos durante la toma de muestras.
+- **Control que demuestra:** Incubación de las placas en las condiciones establecidas para realizar posteriormente la lectura y el recuento.
+- **Autoría y origen:** Propia 
 
 ### Imagen 5 — Lectura final y recuento de colonias
 
 ![Lectura final y recuento de colonias sobre la cuadrícula](../assets/P13/lectura_final_recuento_05.jpg)
 
-- **Pie de foto:** [Placa, tiempo de lectura y colonias observadas sobre la cuadrícula]
-- **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita tu conclusión]
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Pie de foto:** Observación de la placa RODAC después de la incubación y recuento de las cinco colonias identificadas mediante una cuadrícula. Las demás marcas se consideraron posibles burbujas de aire y no se incluyeron en el recuento.
+- **Relación con el resultado principal:** El recuento permitió obtener 5 UFC/placa y calcular un resultado de 0,2 UFC/cm², que se utilizará para valorar la contaminación microbiológica de la superficie estudiada.
+- **Autoría y origen:** Propia 
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| Dificultad para diferenciar las colonias de las posibles burbujas de aire. | Algunas marcas visibles en la placa podían confundirse con colonias. | Se utilizó una cuadrícula para facilitar el recuento y se contabilizaron los cinco puntos identificados como colonias. | Sí, podría influir en el resultado si alguna marca se hubiera identificado incorrectamente. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿Consideras que la superficie estudiada está limpia? Razónalo comparando tu resultado con el valor de referencia del grado que le corresponde. Si muestreaste antes y después de la limpieza, o varias superficies, explica las diferencias encontradas y su posible causa, y qué factores de la toma o de la lectura pueden haber influido en el recuento.
 
-[Escribe aquí tu interpretación técnica.]
+En nuestra práctica se realizó una toma de muestra antes de la limpieza de la superficie, utilizando una placa RODAC.
+Después de la incubación se observaron 5 colonias, obteniendo un resultado de 0,2 UFC/cm².
+Este resultado indica que se han detectado microorganismos capaces de crecer en las condiciones de cultivo utilizadas.
+Para valorar si la superficie presenta un nivel de contaminación adecuado, es necesario comparar el resultado con el valor de referencia establecido para el tipo de superficie estudiada.
+Si el resultado se encuentra por debajo del límite permitido, se considera que cumple el criterio microbiológico aplicado. Si está por encima, podría indicar que es necesario mejorar el procedimiento de limpieza y desinfección.
+En nuestro caso, al haberse realizado la toma antes de la limpieza, el resultado permite conocer la contaminación inicial detectada en la superficie, pero no permite valorar la eficacia de la limpieza posterior.
+También hay que tener en cuenta que el resultado puede verse influido por la presión ejercida durante la toma, el contacto de la placa con la superficie y las condiciones de incubación.
+Por tanto, el resultado obtenido permite cuantificar los microorganismos cultivables recogidos, pero no demuestra que la superficie esté completamente libre de microorganismos.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento realizado y el resultado obtenido permiten considerar alcanzado el objetivo de cuantificar la contaminación de la superficie y valorar su estado de limpieza? Justifica tu valoración y señala cualquier limitación.
 
-[Escribe aquí tu conclusión.]
+Mediante esta práctica hemos aprendido a realizar un control microbiológico de superficies utilizando placas RODAC.
+Durante el procedimiento realizamos la toma de muestras por contacto, la identificación y el sellado de las placas, su incubación y la posterior observación y recuento de las colonias.
+En nuestra muestra se contaron 5 colonias, obteniendo un resultado de 0,2 UFC/cm².
+Este procedimiento permite cuantificar los microorganismos capaces de crecer en las condiciones utilizadas y conocer la contaminación microbiológica de la superficie estudiada.
+Sin embargo, para determinar si la superficie cumple los criterios de limpieza es necesario comparar el resultado con el valor de referencia correspondiente.
+Además, como la muestra se tomó antes de la limpieza, no podemos comprobar si el proceso de limpieza y desinfección fue eficaz.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -219,35 +231,35 @@ Responde de forma razonada a las cuatro preguntas.
 
 **1. Procedimiento:** ¿Por qué la placa RODAC debe llenarse hasta formar una superficie convexa y por qué se presiona levemente, sin deslizarla, durante la toma?
 
-[Respuesta del alumnado]
+La placa RODAC debe tener una superficie convexa para que el agar entre correctamente en contacto con la superficie que queremos estudiar. Se presiona suavemente y sin deslizarla para recoger los microorganismos presentes sin extenderlos ni alterar la muestra.
 
 **2. Interpretación:** ¿Qué significa la expresión «mesófilos aerobios»? Relaciónala con el medio y la temperatura de incubación utilizados.
 
-[Respuesta del alumnado]
+Los mesófilos son microorganismos que crecen a temperaturas moderadas y los aerobios necesitan oxígeno para desarrollarse. El medio de cultivo les proporciona los nutrientes necesarios y la temperatura de incubación favorece su crecimiento.
 
 **3. Conclusiones:** ¿Por qué un recuento inferior al valor de referencia no demuestra que la superficie esté libre de microorganismos?
 
-[Respuesta del alumnado]
+Porque pueden existir microorganismos que no crezcan en el medio de cultivo o en las condiciones de incubación utilizadas. Por eso, un resultado bajo no significa que la superficie esté completamente libre de microorganismos.
 
 **4. Aprendizaje y transferencia:** ¿En qué zonas de un hospital sería útil realizar estudios de superficies y qué decisiones podrían tomarse a partir de sus resultados?
 
-[Respuesta del alumnado]
+Sería útil realizar estos estudios en quirófanos, habitaciones, salas de curas, consultas y zonas de preparación de material. Los resultados permitirían comprobar si la limpieza y desinfección son eficaces y, si se detecta una contaminación elevada, revisar los protocolos y mejorar las medidas de higiene.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P13` |
-| Fecha de toma / lectura | [Completa] |
+| Fecha de toma / lectura | Fecha de toma:16/12/26 y fecha de lectura:18/12/26 |
 | UD / RA / CE | `UD3 / RA04 / CE04.a, CE04.b, CE04.c, CE04.e, CE04.f` |
-| Agrupamiento | [Individual / pareja / equipo; especifica] |
-| Superficies, momento de la toma y número de placas | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y estado final de las placas | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Individual |
+| Superficies, momento de la toma y número de placas | Superficie: llamador de luz en el baño de los ciclos, antes de la limpieza, y se utilizó una placa RODAC. |
+| Controles | Identificación, sellado e incubación de la placa y posterior observación del crecimiento. |
+| Resultado | 5 colonias contadas. Resultado: 5 UFC/placa y 0,2 UFC/cm². |
+| Interpretación | Muestra tomada antes de la limpieza. El resultado representa la contaminación microbiológica inicial detectada. |
+| Incidencias y acciones correctoras | Se utilizó una cuadrícula para facilitar la diferenciación y el recuento de las colonias frente a las posibles burbujas de aire. |
+| Ruta de residuos y estado final de las placas | Eliminación de la placa utilizada como residuo biológico o infeccioso, siguiendo las indicaciones del centro. |
+| Estado de entrega | Entregado |
 
 ## 16. Fuentes técnicas y documentales
 
