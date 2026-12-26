@@ -113,12 +113,12 @@ Valores límite recomendados (EU, 2008; AEMPS, 2009; OMS, 2011; PIC/S, 2014). Pa
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha de la toma de muestras:** [dd/mm/aaaa]
-- **Fecha de la lectura final:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja o equipo de trabajo, si procede:** [Indica los nombres o escribe «Trabajo individual»]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
+- **Nombre y apellidos:** Natalia Carrasco Jiménez
+- **Fecha de la toma de muestras:** 16/12/2026
+- **Fecha de la lectura final:** 18/12/2026
+- **Grupo:** 2º Laboratorio Clínico y Biomédico
+- **Pareja o equipo de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal que realizaste:** Preparar el medio de cultivo, tomar la muestra, incubar y hacer el recuento y los cálculos de las colonias.
 - **Modalidad realmente realizada:** [Ejecución real supervisada en el laboratorio docente; describe cualquier fase que no hayas realizado personalmente]
 - **Superficies muestreadas y momento de la toma:** [Indica cada superficie y si la toma fue antes o después de la limpieza]
 
