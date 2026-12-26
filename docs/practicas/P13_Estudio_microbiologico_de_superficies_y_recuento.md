@@ -119,8 +119,8 @@ Valores límite recomendados (EU, 2008; AEMPS, 2009; OMS, 2011; PIC/S, 2014). Pa
 - **Grupo:** 2º Laboratorio Clínico y Biomédico
 - **Pareja o equipo de trabajo, si procede:** Trabajo individual
 - **Rol o tarea principal que realizaste:** Preparar el medio de cultivo, tomar la muestra, incubar y hacer el recuento y los cálculos de las colonias.
-- **Modalidad realmente realizada:** [Ejecución real supervisada en el laboratorio docente; describe cualquier fase que no hayas realizado personalmente]
-- **Superficies muestreadas y momento de la toma:** [Indica cada superficie y si la toma fue antes o después de la limpieza]
+- **Modalidad realmente realizada:** Ejecución real supervisada en el laboratorio docente. Se trabajó con placas RODAC para realizar la toma de muestras por contacto, su identificación y la posterior observación y recuento de las colonias.
+- **Superficies muestreadas y momento de la toma:** Se realizó una toma de muestra en una superficie, antes de su limpieza, utilizando una placa RODAC. La superficie concreta era un llamador de la luz del baño de los chicos.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -130,14 +130,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Plaza RODAC y rotulador permanente para identificarla. |
+| Equipos | Estufa de cultivo para la incubación de la placa. |
+| Reactivos/materiales | Medio de cultivo, |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
-
+| Plaza RODAC utilizada después d esa incubación | Biológicos o infecciosos |
+|Guantes desechables contaminados | Urbano o asimilables a urbano |
+| Papel | Urbano o asimilables a urbano |
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -146,8 +147,8 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Para cada placa: colonias contadas (UFC/placa), operación UFC/placa ÷ 25 cm² y resultado en UFC/cm²] |
-| Configuración de equipos (si procede) | [Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación y tiempo de cada lectura] |
+| Cálculos (si procede) | Se contaron 5 colonias en la placa RODAC. Se dividió el número de colonias entre los  25 cm² de superficie de contacto: 5/25=0,2 UFC/cm² |
+| Configuración de equipos (si procede) | Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación y tiempo de cada lectura] |
 | Características del producto o resultado final | [Para cada placa: superficie y momento de la toma, lectura a las 24 h y, si procede, a las 48 h, aspecto de las colonias, resultado en UFC/placa y UFC/cm², valor de referencia aplicado y si queda por debajo o por encima] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
