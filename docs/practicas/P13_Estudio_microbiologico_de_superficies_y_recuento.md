@@ -132,7 +132,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 |---|---|
 | Instrumental | Plaza RODAC y rotulador permanente para identificarla. |
 | Equipos | Estufa de cultivo para la incubación de la placa. |
-| Reactivos/materiales | Medio de cultivo, |
+| Reactivos/materiales | Medio de cultivo y guantes desechables |
 
 | Residuo previsto | Tipo |
 |---|---|
