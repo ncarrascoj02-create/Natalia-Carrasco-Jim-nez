@@ -219,7 +219,7 @@ Por tanto, el resultado obtenido permite cuantificar los microorganismos cultiva
 ¿En qué medida el procedimiento realizado y el resultado obtenido permiten considerar alcanzado el objetivo de cuantificar la contaminación de la superficie y valorar su estado de limpieza? Justifica tu valoración y señala cualquier limitación.
 
 Mediante esta práctica hemos aprendido a realizar un control microbiológico de superficies utilizando placas RODAC.
-Durante el procedimiento realizamos la toma de muestras por contacto, la identificación y el sellado de las placas, su incubación y la posterior observación y recuento de las colonias.
+Durante el procedimiento realizamos la toma de muestras por contacto, la identificación, su incubación y la posterior observación y recuento de las colonias.
 En nuestra muestra se contaron 5 colonias, obteniendo un resultado de 0,2 UFC/cm².
 Este procedimiento permite cuantificar los microorganismos capaces de crecer en las condiciones utilizadas y conocer la contaminación microbiológica de la superficie estudiada.
 Sin embargo, para determinar si la superficie cumple los criterios de limpieza es necesario comparar el resultado con el valor de referencia correspondiente.
@@ -254,7 +254,7 @@ Sería útil realizar estos estudios en quirófanos, habitaciones, salas de cura
 | UD / RA / CE | `UD3 / RA04 / CE04.a, CE04.b, CE04.c, CE04.e, CE04.f` |
 | Agrupamiento | Individual |
 | Superficies, momento de la toma y número de placas | Superficie: llamador de luz en el baño de los ciclos, antes de la limpieza, y se utilizó una placa RODAC. |
-| Controles | Identificación, sellado e incubación de la placa y posterior observación del crecimiento. |
+| Controles | Identificación e incubación de la placa y posterior observación del crecimiento. |
 | Resultado | 5 colonias contadas. Resultado: 5 UFC/placa y 0,2 UFC/cm². |
 | Interpretación | Muestra tomada antes de la limpieza. El resultado representa la contaminación microbiológica inicial detectada. |
 | Incidencias y acciones correctoras | Se utilizó una cuadrícula para facilitar la diferenciación y el recuento de las colonias frente a las posibles burbujas de aire. |
