@@ -148,7 +148,7 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | Se contaron 5 colonias en la placa RODAC. Se dividió el número de colonias entre los  25 cm² de superficie de contacto: 5/25=0,2 UFC/cm² |
-| Configuración de equipos (si procede) | Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación:37 grados y tiempo de cada lectura. |
+| Configuración de equipos (si procede) | Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación:37 grados y tiempo de cada lectura: 48 horas. |
 | Características del producto o resultado final | Se observó crecimiento de 5 colonias en la placa RODAC. Los puntos negros señalados en el esquema corresponden a las colonias contadas. Las demás marcas visibles se consideraron posibles burbujas de aire y no se incluyeron en el recuento. El resultado fue de 5 UFC/placa y 0,2 UFC/cm². |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
